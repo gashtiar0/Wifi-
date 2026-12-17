@@ -30,7 +30,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -136,6 +135,8 @@ object Ic {
     val Apps = Icons.Rounded.Apps
     val Tune = Icons.Rounded.Tune
     val Trend = Icons.Rounded.ShowChart
+    val Image = Icons.Rounded.Image
+    val Rocket = Icons.Rounded.AutoAwesome
 }
 
 fun deviceIcon(type: String): ImageVector = when (type) {

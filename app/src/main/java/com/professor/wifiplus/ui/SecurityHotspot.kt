@@ -20,7 +20,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -54,6 +53,7 @@ fun SecurityScreen(nav: Nav) {
     val v by Prefs.version.collectAsState()
     val q by Repo.dnsQueries.collectAsState()
     val b by Repo.dnsBlocked.collectAsState()
+    var bigDialog by remember { mutableStateOf("") }
     if (v < 0) return
     val log = Repo.db.events("security", 40)
     ScreenList(S.tr("security"), { nav.back() }) {
@@ -74,6 +74,12 @@ fun SecurityScreen(nav: Nav) {
                     ToggleRow(Ic.Vpn, "بلۆکی VPN و DNSی شاراوە", "OpenVPN، WireGuard، IPSec، DoT", Prefs.blockVpn, Purple) { Prefs.blockVpn = it }
                     Divider()
                     ToggleRow(Ic.Down, "بلۆکی تۆرێنت", "داگرتنی گەورە بە BitTorrent", Prefs.blockTorrent, Teal) { Prefs.blockTorrent = it }
+                    Divider()
+                    ToggleRow(Ic.Down, "سنووردارکردنی داگرتنی گەورە", "ئەگەر ئامێرێک ١ خولەک بە خێرایی ${Prefs.bigDlTrigger} KB/s دابگرێت، بۆ ١٠ خولەک دەکرێتە ${Prefs.bigDlCap} KB/s", Prefs.bigDlLimit, Orange) { Prefs.bigDlLimit = it }
+                    if (Prefs.bigDlLimit) Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(bottom = 6.dp)) {
+                        SoftButton("دەستپێک: ${Prefs.bigDlTrigger}", color = Orange) { bigDialog = "trigger" }
+                        SoftButton("سنوور: ${Prefs.bigDlCap}", color = Orange) { bigDialog = "cap" }
+                    }
                     Divider()
                     ToggleRow(Ic.Update, "بلۆکی ئەپدەیتی گەورە", "ئەپدەیتی ویندۆز، یاری و سیستەم لەسەر هۆتسپۆت", Prefs.blockUpdates, Blue) { Prefs.blockUpdates = it }
                     Divider()
@@ -107,6 +113,10 @@ fun SecurityScreen(nav: Nav) {
             }
         }
     }
+    when (bigDialog) {
+        "trigger" -> InputDialog("خێرایی دەستپێک (KB/s)", "${Prefs.bigDlTrigger}", true, "1500 KB/s ≈ 12 Mbps", { bigDialog = "" }) { Prefs.bigDlTrigger = (it.toIntOrNull() ?: 1500).coerceAtLeast(100); bigDialog = "" }
+        "cap" -> InputDialog("سنووری خێرایی (KB/s)", "${Prefs.bigDlCap}", true, "300 KB/s ≈ 2.4 Mbps", { bigDialog = "" }) { Prefs.bigDlCap = (it.toIntOrNull() ?: 300).coerceAtLeast(50); bigDialog = "" }
+    }
 }
 
 fun qrBitmap(text: String, size: Int = 512): Bitmap? = try {
@@ -134,6 +144,8 @@ fun HotspotScreen(nav: Nav) {
     var dialog by remember { mutableStateOf("") }
     val scope = rememberCoroutineScope()
     if (v < 0) return
+    var secNow by remember { mutableStateOf(-2) }
+    androidx.compose.runtime.LaunchedEffect(iface) { secNow = if (root == true) withContext(Dispatchers.IO) { NetEngine.hotspotSecurity() } else -1 }
     val qr = remember(ssid, pass) { qrBitmap(wifiQrText(ssid, pass)) }
     val strength = Reports.strength(pass)
     val strengthColor = listOf(Red, Red, Orange, Teal, Green)[strength]
@@ -147,6 +159,10 @@ fun HotspotScreen(nav: Nav) {
                     Column(Modifier.weight(1f)) {
                         Text(if (iface != null) "هۆتسپۆت چالاکە" else "هۆتسپۆت کوژاوەتەوە", style = MaterialTheme.typography.titleLarge)
                         Text(if (iface != null) "ڕووکار: $iface" else "هەڵیبکە بۆ بینینی ئامێرەکان", style = MaterialTheme.typography.bodySmall)
+                        if (secNow >= -1) Row(Modifier.padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Tag("پاراستن: ${NetEngine.securityName(secNow)}", when (secNow) { 0 -> Red; 1 -> Orange; 2, 3 -> Green; else -> pal.sub })
+                            if (secNow == 1) Tag("WPA3 پێشنیار دەکرێت", Teal)
+                        }
                     }
                 }
             }
@@ -174,6 +190,13 @@ fun HotspotScreen(nav: Nav) {
                     Spacer(Modifier.height(6.dp))
                     Chips(listOf("2.4 GHz", "5 GHz", "خۆکار"), when (Prefs.hsBand) { 5 -> 1; 0 -> 2; else -> 0 }) { Prefs.hsBand = listOf(2, 5, 0)[it] }
                     Text("2.4GHz دوورتر دەگات، 5GHz خێراترە بەڵام دووری کەمترە.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
+                    Spacer(Modifier.height(12.dp))
+                    Text("جۆری پاراستن", style = MaterialTheme.typography.titleSmall)
+                    Spacer(Modifier.height(6.dp))
+                    Chips(listOf("WPA2", "WPA2/WPA3", "WPA3"), listOf("wpa2", "wpa3_transition", "wpa3").indexOf(Prefs.hsSecurity).coerceAtLeast(0)) {
+                        Prefs.hsSecurity = listOf("wpa2", "wpa3_transition", "wpa3")[it]
+                    }
+                    Text("WPA3 پارێزراوترە، بەڵام ئامێرە کۆنەکان پشتیوانی ناکەن. WPA2/WPA3 هەردووکیان قبووڵ دەکات.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
                     Spacer(Modifier.height(14.dp))
                     PrimaryButton("پاشەکەوت و هەڵکردن", Modifier.fillMaxWidth(), Ic.Power, Green) {
                         Prefs.hsSsid = ssid; Prefs.hsPass = pass; Prefs.lastPassChange = System.currentTimeMillis()

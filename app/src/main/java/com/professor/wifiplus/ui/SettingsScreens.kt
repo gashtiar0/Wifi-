@@ -27,7 +27,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -107,12 +106,13 @@ fun SettingsScreen(nav: Nav) {
                     Spacer(Modifier.height(14.dp))
                     Text("فۆنت", style = MaterialTheme.typography.titleSmall)
                     Spacer(Modifier.height(6.dp))
-                    Chips(listOf("سیستەم", "Sans", "Serif", "Mono"), Prefs.fontIdx) { Prefs.fontIdx = it }
+                    Chips(listOf("وەزیرمەتن", "سیستەم", "Serif", "Mono"), Prefs.fontIdx) { Prefs.fontIdx = it }
+                    Text("وەزیرمەتن فۆنتێکی کوردییە و هەموو پیتەکانی وەک ڕ ڵ ێ ۆ ە بە جوانی پیشان دەدات.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
                     Spacer(Modifier.height(14.dp))
                     Text("زمان", style = MaterialTheme.typography.titleSmall)
                     Spacer(Modifier.height(6.dp))
                     Chips(listOf("کوردی", "عربي", "English"), listOf("ckb", "ar", "en").indexOf(Prefs.lang).coerceAtLeast(0)) { Prefs.lang = listOf("ckb", "ar", "en")[it] }
-                    Text("زمانی سەرەکی کوردییە. عەرەبی و ئینگلیزی بۆ ناونیشانە سەرەکییەکانن.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
+                    Text("هەموو ڕووکاری ئەپەکە بەم زمانانە وەردەگێڕدرێت.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
                     Spacer(Modifier.height(8.dp))
                     ToggleRow(Ic.Person, "دۆخی ئاسان", "تەنیا دوگمە گەورەکان، بۆ دایک و باوک", Prefs.easyMode, Green) { Prefs.easyMode = it }
                 }
@@ -223,6 +223,9 @@ fun ReportsScreen(nav: Nav) {
     val pdf = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/pdf")) { uri ->
         if (uri != null) msg = if (Reports.exportPdf(ctx, uri, "ڕاپۆرتی Wifi+", Reports.fullReportLines())) "PDF دروست کرا ✓" else "هەڵە"
     }
+    val png = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("image/png")) { uri ->
+        if (uri != null) msg = if (Reports.exportPng(ctx, uri, "ڕاپۆرتی Wifi+", Reports.fullReportLines())) "وێنە دروست کرا ✓" else "هەڵە"
+    }
     val from = when (range) { 0 -> Day.daysAgo(6); 1 -> Day.cycleStart(Prefs.cycleDay); else -> Day.today() }
     val list = Reports.usageSince(from)
     val total = list.sumOf { it.bytes }.coerceAtLeast(1)
@@ -273,6 +276,7 @@ fun ReportsScreen(nav: Nav) {
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 PrimaryButton("PDF", Modifier.weight(1f), Ic.Pdf) { pdf.launch("wifiplus-report-${Day.today()}.pdf") }
+                PrimaryButton("وێنە", Modifier.weight(1f), Ic.Image, Pink) { png.launch("wifiplus-report-${Day.today()}.png") }
                 PrimaryButton("ناردن", Modifier.weight(1f), Ic.Send, Teal) {
                     val i = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, Reports.weeklyText())
                     ctx.startActivity(Intent.createChooser(i, "ناردنی ڕاپۆرت"))
@@ -417,6 +421,7 @@ data class Feature(val name: String, val route: String)
 val features = listOf(
     Feature("ئامێرە بەستراوەکان", "devices"), Feature("بلۆککردنی ئامێر", "devices"), Feature("لیستی سپی", "devices"), Feature("قوفڵی کاتی", "devices"),
     Feature("خێزان و پرۆفایل", "family"), Feature("کاتی نووستن", "family"), Feature("کاتی خوێندن", "family"), Feature("SafeSearch", "family"),
+    Feature("ڕێکخستنی ئینتەرنێت", "optimize"), Feature("باشترین ڕێکخستن", "optimize"), Feature("TCP BBR", "optimize"),
     Feature("تاقیکردنەوەی خێرایی", "speed"), Feature("پشکنەری DNS", "dns"), Feature("ئیشارەت و تاوەر", "signal"), Feature("نەخشەی ئیشارەت", "signal"),
     Feature("داتای پاکێج", "usage"), Feature("پێشبینی داتا", "usage"), Feature("ئەپەکانی مۆبایل", "apps"), Feature("فایەروۆڵ", "apps"),
     Feature("Ping", "tools"), Feature("Traceroute", "tools"), Feature("Wake on LAN", "tools"), Feature("IPی گشتی", "tools"), Feature("پشکنینی پۆرت", "tools"),
@@ -473,7 +478,7 @@ fun Onboarding(onDone: () -> Unit) {
         }
         Spacer(Modifier.height(26.dp))
         val (t, sub) = pages[page]
-        Text(buildAnnotatedString {
+        androidx.compose.material3.Text(buildAnnotatedString {
             append(t.first + "\n")
             withStyle(SpanStyle(color = pal.primary)) { append(t.second) }
             append("\n" + t.third)

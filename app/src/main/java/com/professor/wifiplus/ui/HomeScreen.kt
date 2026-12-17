@@ -20,7 +20,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -107,7 +106,7 @@ fun HomeScreen(nav: Nav, onVoice: () -> Unit) {
                         Spacer(Modifier.height(12.dp))
                         Text("↓ ${Fmt.mbps(down)}", color = Color.White, fontSize = 22.sp, fontWeight = FontWeight.Bold)
                         Text("↑ ${Fmt.mbps(up)}", color = Color.White.copy(alpha = 0.85f), fontSize = 14.sp)
-                        if (!running) Text("پاسەوان نەوەستاوە — دەستپێکردن", color = Color.White, fontSize = 12.sp, modifier = Modifier.padding(top = 6.dp).clickable { Repo.startService(Repo.app) })
+                        if (!running) Text("پاسەوان وەستاوە — دەستپێکردن", color = Color.White, fontSize = 12.sp, modifier = Modifier.padding(top = 6.dp).clickable { Repo.startService(Repo.app) })
                     }
                     Box(contentAlignment = Alignment.Center) {
                         ProgressRing(pct, 104.dp, 11.dp, Color.White) {
@@ -142,7 +141,7 @@ fun HomeScreen(nav: Nav, onVoice: () -> Unit) {
                 QuickCircle(if (Prefs.pauseAll) Ic.Play else Ic.Pause, if (Prefs.pauseAll) "بەردەوام" else "ڕاگرتن", Red) { Prefs.pauseAll = !Prefs.pauseAll }
                 QuickCircle(Ic.Speed, "خێرایی", Blue) { nav.go("speed") }
                 QuickCircle(Ic.Dns, "DNS", Teal) { nav.go("dns") }
-                QuickCircle(Ic.Signal, "ئیشارەت", Orange) { nav.go("signal") }
+                QuickCircle(Ic.Rocket, "ڕێکخستن", Orange) { nav.go("optimize") }
                 QuickCircle(Ic.Chart, "ڕاپۆرت", Pink) { nav.go("reports") }
             }
         }

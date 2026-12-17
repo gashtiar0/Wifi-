@@ -46,6 +46,8 @@ class GuardService : Service() {
     private var lastPwCheck = 0L
     private val alertThrottle = HashMap<String, Long>()
     private val seenFailedMacs = HashSet<String>()
+    private val heavySince = HashMap<String, Long>()
+    private val bigUntil = HashMap<String, Long>()
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -89,7 +91,7 @@ class GuardService : Service() {
 
     private suspend fun loop() {
         Repo.rootOk.value = Root.check()
-        if (Repo.rootOk.value == true) NetEngine.grantUsageAccess(packageName)
+        if (Repo.rootOk.value == true) { NetEngine.grantUsageAccess(packageName); Optimizer.reapplyOnBoot() }
         while (scope.isActive) {
             try { tick() } catch (e: Exception) { Repo.lastError.value = e.message ?: e.toString() }
             delay(3000)
@@ -215,6 +217,18 @@ class GuardService : Service() {
             }
         }
 
+        // big downloads: throttle a device that downloads very fast for over a minute
+        if (Prefs.bigDlLimit) for (n in neigh) {
+            val r = rates[n.mac]?.first ?: 0L
+            if (r > Prefs.bigDlTrigger * 1024L) heavySince.putIfAbsent(n.mac, now) else heavySince.remove(n.mac)
+            val hs = heavySince[n.mac]
+            if (hs != null && now - hs > 60_000 && (bigUntil[n.mac] ?: 0L) < now) {
+                bigUntil[n.mac] = now + 600_000L
+                heavySince.remove(n.mac)
+                Notifier.alert(this, "داگرتنی گەورە", "${Repo.config[n.mac]?.label ?: n.mac} فایلێکی گەورە دادەگرێت — بۆ ١٠ خولەک خێرایی سنووردار کرا", "usage")
+            }
+        }
+
         // online state & connection history
         val onlineNow = HashSet<String>()
         for (n in neigh) {
@@ -238,7 +252,13 @@ class GuardService : Service() {
         for (d in Repo.config.values) {
             val ip = neigh.firstOrNull { it.mac == d.mac }?.ip ?: ""
             if (Repo.blockedNow.containsKey(d.mac)) blocked += d.mac to ip
-            if (d.limitKbps > 0 && ip.isNotBlank()) limits += Triple(ip, d.limitKbps, "")
+            val big = Prefs.bigDlLimit && (bigUntil[d.mac] ?: 0L) > now
+            val lim = when {
+                big && d.limitKbps > 0 -> minOf(d.limitKbps, Prefs.bigDlCap)
+                big -> Prefs.bigDlCap
+                else -> d.limitKbps
+            }
+            if (lim > 0 && ip.isNotBlank()) limits += Triple(ip, lim, "")
         }
         val prioIp = if (Prefs.priorityMac.isNotBlank()) neigh.firstOrNull { it.mac == Prefs.priorityMac }?.ip ?: "" else ""
         NetEngine.applyRules(NetEngine.Rules(

@@ -90,7 +90,7 @@ object NetEngine {
     fun setup(iface: String, dnsProxy: Boolean) {
         if (setupIface == iface) return
         val s = StringBuilder()
-        s.appendLine("settings put global tether_offload_disabled 1")
+        s.appendLine("settings put global tether_offload_disabled ${if (Prefs.fastTether) 0 else 1}")
         for (t in listOf("iptables", "ip6tables")) {
             s.appendLine("$t -N WFP_FWD 2>/dev/null; $t -F WFP_FWD")
             s.appendLine("$t -C FORWARD -j WFP_FWD 2>/dev/null || $t -I FORWARD 1 -j WFP_FWD")
@@ -112,6 +112,8 @@ object NetEngine {
         fwdSignature = ""
         setupIface = iface
     }
+
+    fun resetSetup() { setupIface = null; fwdSignature = "" }
 
     fun setDnsRedirect(iface: String, on: Boolean) {
         val s = StringBuilder("iptables -t nat -F WFP_DNS; iptables -F WFP_IN\n")
@@ -234,7 +236,7 @@ object NetEngine {
 
     // ---------------- hotspot control ----------------
     fun startHotspot(ssid: String, pass: String, band: Int): String {
-        val sec = if (pass.length >= 8) "wpa2" else "open"
+        val sec = if (pass.length >= 8) Prefs.hsSecurity.ifBlank { "wpa2" } else "open"
         val b = when (band) { 5 -> "5"; 6 -> "6"; 0 -> "any"; else -> "2" }
         val cmd = "cmd wifi start-softap ${Root.q(ssid)} $sec ${if (sec == "open") "" else Root.q(pass)} -b $b"
         return Root.run(cmd)
@@ -242,7 +244,17 @@ object NetEngine {
 
     fun stopHotspot(): String = Root.run("cmd wifi stop-softap; cmd wifi stop-lohs 2>/dev/null")
 
-    fun hotspotInfo(): String = Root.run("dumpsys wifi 2>/dev/null | grep -i -E 'SoftApConfiguration|mSecurityType|ssid=|passphrase' | head -20")
+    fun hotspotInfo(): String = Root.run("dumpsys wifi 2>/dev/null | grep -i -E 'SoftApConfiguration|SecurityType|ssid=|passphrase' | head -20")
+
+    /** Security type of the current hotspot config: 0 open, 1 WPA2, 2 WPA3 transition, 3 WPA3, -1 unknown. */
+    fun hotspotSecurity(): Int {
+        val out = Root.run("dumpsys wifi 2>/dev/null | grep -i -E 'securityType' | head -5")
+        return Regex("(?i)securityType\\s*[=:]\\s*(\\d)").find(out)?.groupValues?.get(1)?.toIntOrNull() ?: -1
+    }
+
+    fun securityName(t: Int): String = when (t) {
+        0 -> "کراوە (بێ وشەی نهێنی)"; 1 -> "WPA2"; 2 -> "WPA2/WPA3"; 3 -> "WPA3"; 4, 5 -> "OWE"; else -> "نەزانراو"
+    }
 
     fun setPrivateDns(host: String?) {
         if (host.isNullOrBlank()) Root.run("settings put global private_dns_mode off")

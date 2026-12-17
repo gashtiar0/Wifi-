@@ -1,7 +1,12 @@
 package com.professor.wifiplus
 
 import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.RectF
+import android.graphics.Typeface
+import androidx.core.content.res.ResourcesCompat
 import android.graphics.Paint
 import android.graphics.pdf.PdfDocument
 import android.net.Uri
@@ -55,7 +60,8 @@ object Reports {
     fun exportPdf(ctx: Context, uri: Uri, title: String, lines: List<String>): Boolean {
         return try {
             val doc = PdfDocument()
-            val paint = Paint().apply { color = Color.rgb(30, 30, 50); textSize = 12f; isAntiAlias = true; textAlign = Paint.Align.RIGHT }
+            val tf = font(ctx)
+            val paint = Paint().apply { color = Color.rgb(30, 30, 50); textSize = 12f; isAntiAlias = true; textAlign = Paint.Align.RIGHT; typeface = tf }
             val head = Paint(paint).apply { textSize = 18f; isFakeBoldText = true; color = Color.rgb(91, 91, 247) }
             val w = 595; val h = 842
             var pageNo = 1
@@ -77,6 +83,39 @@ object Reports {
             doc.finishPage(page)
             ctx.contentResolver.openOutputStream(uri)?.use { doc.writeTo(it) }
             doc.close()
+            true
+        } catch (_: Exception) { false }
+    }
+
+    fun font(ctx: Context, bold: Boolean = false): Typeface =
+        try { ResourcesCompat.getFont(ctx, if (bold) R.font.vazirmatn_bold else R.font.vazirmatn_regular) ?: Typeface.DEFAULT } catch (_: Exception) { Typeface.DEFAULT }
+
+    /** Renders the report as a tall PNG image (good for sharing in Telegram/WhatsApp). */
+    fun exportPng(ctx: Context, uri: Uri, title: String, lines: List<String>): Boolean {
+        return try {
+            val w = 1080
+            val lineH = 46
+            val h = 260 + lines.size * lineH + 80
+            val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+            val c = Canvas(bmp)
+            c.drawColor(Color.rgb(244, 245, 251))
+            val card = Paint().apply { color = Color.WHITE; isAntiAlias = true }
+            c.drawRoundRect(RectF(30f, 200f, w - 30f, h - 40f), 40f, 40f, card)
+            val headBg = Paint().apply { color = Color.rgb(91, 91, 247); isAntiAlias = true }
+            c.drawRoundRect(RectF(30f, 30f, w - 30f, 170f), 40f, 40f, headBg)
+            val head = Paint().apply { color = Color.WHITE; textSize = 52f; isAntiAlias = true; textAlign = Paint.Align.RIGHT; typeface = font(ctx, true) }
+            c.drawText(title, w - 70f, 105f, head)
+            val sub = Paint(head).apply { textSize = 28f; typeface = font(ctx) }
+            c.drawText("گەشتیار یوسف و تیمی پرۆفیسۆر — " + Fmt.dateTime(System.currentTimeMillis()), w - 70f, 150f, sub)
+            val p = Paint().apply { color = Color.rgb(30, 30, 50); textSize = 32f; isAntiAlias = true; textAlign = Paint.Align.RIGHT; typeface = font(ctx) }
+            var y = 260f
+            for (l in lines) {
+                p.isFakeBoldText = l.startsWith("—") || l.startsWith("📊") || l.startsWith("📅")
+                c.drawText(l, w - 70f, y, p)
+                y += lineH
+            }
+            ctx.contentResolver.openOutputStream(uri)?.use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+            bmp.recycle()
             true
         } catch (_: Exception) { false }
     }

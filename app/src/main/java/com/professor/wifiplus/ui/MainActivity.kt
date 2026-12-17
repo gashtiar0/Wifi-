@@ -33,7 +33,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
@@ -153,6 +152,7 @@ fun MainShell() {
             r == "more" -> MoreScreen(nav)
             r == "speed" -> SpeedScreen(nav)
             r == "dns" -> DnsScreen(nav)
+            r == "optimize" -> OptimizeScreen(nav)
             r == "signal" -> SignalScreen(nav)
             r == "usage" -> UsageScreen(nav)
             r == "apps" -> AppsScreen(nav)
@@ -244,7 +244,7 @@ fun QuickActions(nav: Nav, onClose: () -> Unit) {
             }
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 QuickTile(Ic.Dns, "DNS", Teal, Modifier.weight(1f)) { onClose(); nav.go("dns") }
-                QuickTile(Ic.Qr, "QR", Purple, Modifier.weight(1f)) { onClose(); nav.go("hotspot") }
+                QuickTile(Ic.Rocket, "ڕێکخستن", Purple, Modifier.weight(1f)) { onClose(); nav.go("optimize") }
                 QuickTile(Ic.Search, "گەڕان", Orange, Modifier.weight(1f)) { onClose(); nav.go("search") }
             }
         }

@@ -10,7 +10,9 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
+import com.professor.wifiplus.R
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 import com.professor.wifiplus.Prefs
@@ -40,6 +42,13 @@ val themeColors = listOf(
 )
 val themeColorNames = listOf("نیلی", "شین", "فیرۆزەیی", "سەوز", "پرتەقاڵی", "پەمەیی", "مۆر", "سوور")
 
+val Vazirmatn = FontFamily(
+    Font(R.font.vazirmatn_regular, FontWeight.Normal),
+    Font(R.font.vazirmatn_medium, FontWeight.Medium),
+    Font(R.font.vazirmatn_semibold, FontWeight.SemiBold),
+    Font(R.font.vazirmatn_bold, FontWeight.Bold),
+)
+
 val LocalPal = staticCompositionLocalOf {
     Palette(Color(0xFF5B5BF7), Color(0xFFEDEDFE), Color(0xFFF4F5FB), Color.White, Color(0xFF1B1B2F), Color(0xFF8A8AA3), Color(0xFFEDEEF5), false)
 }
@@ -55,7 +64,7 @@ fun WifiTheme(content: @Composable () -> Unit) {
     val p = if (dark) Palette(primary, soft(primary, true), Color(0xFF0F1020), Color(0xFF1A1B2E), Color(0xFFF2F2FA), Color(0xFF9A9AB5), Color(0xFF26283F), true)
     else Palette(primary, soft(primary, false), Color(0xFFF4F5FB), Color.White, Color(0xFF1B1B2F), Color(0xFF8A8AA3), Color(0xFFEDEEF5), false)
 
-    val family = when (Prefs.fontIdx) { 1 -> FontFamily.SansSerif; 2 -> FontFamily.Serif; 3 -> FontFamily.Monospace; else -> FontFamily.Default }
+    val family = when (Prefs.fontIdx) { 1 -> FontFamily.Default; 2 -> FontFamily.Serif; 3 -> FontFamily.Monospace; else -> Vazirmatn }
     val base = TextStyle(fontFamily = family, color = p.text)
     val typo = Typography(
         headlineLarge = base.copy(fontSize = 30.sp, fontWeight = FontWeight.Bold, lineHeight = 38.sp),

@@ -14,7 +14,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -64,6 +63,7 @@ fun MoreScreen(nav: Nav) {
         item {
             WCard {
                 Column {
+                    NavRow(Ic.Rocket, "ڕێکخستنی ئینتەرنێت", "باشترین ڕێکخستن بە یەک دەست لێدان", tint = pal.primary) { nav.go("optimize") }
                     NavRow(Ic.Hotspot, S.tr("hotspot"), "هەڵکردن، وشەی نهێنی، QR، خشتە، باند", tint = Green) { nav.go("hotspot") }
                     NavRow(Ic.Speed, S.tr("speed"), "Download، Upload، Ping، Jitter و مێژوو", tint = Blue) { nav.go("speed") }
                     NavRow(Ic.Dns, S.tr("dns"), "خێراترین DNS بدۆزەرەوە و دایبنێ", tint = Teal) { nav.go("dns") }

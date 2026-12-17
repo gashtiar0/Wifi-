@@ -93,6 +93,12 @@ object Prefs {
     var hsPass by S("hsPass", "")
     var hsBand by I("hsBand", 2)
     var hsHidden by B("hsHidden", false)
+    var hsSecurity by S("hsSecurity", "wpa2")
+    var fastTether by B("fastTether", false)
+    var optApplied by B("optApplied", false)
+    var bigDlLimit by B("bigDlLimit", false)
+    var bigDlTrigger by I("bigDlTrigger", 1500) // KB/s sustained 1 minute
+    var bigDlCap by I("bigDlCap", 300) // KB/s for 10 minutes
     var autoOffIdleMin by I("autoOffIdleMin", 0)
     var scheduleOn by I("scheduleOn", -1)  // minute of day
     var scheduleOff by I("scheduleOff", -1)

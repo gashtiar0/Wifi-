@@ -1,0 +1,610 @@
+پۆرت	المنفذ	Port
+سایت	موقع	Site
+هەڵە	خطأ	Error
+پشکنینی گەیشتن بە سێرڤەرێک و کاتی وەڵامدانەوە	فحص الوصول إلى خادم وزمن الاستجابة	Check reachability of a server and response time
+ڕێگای پاکێتەکان تا دەگەنە سێرڤەر	مسار الحزم حتى تصل إلى الخادم	The path packets take to reach the server
+کوالیتی بۆ یاری و پەیوەندی ڤیدیۆیی (Jitter و Packet Loss	الجودة للألعاب ومكالمات الفيديو (Jitter و Packet Loss	Quality for gaming and video calls (Jitter and Packet Loss
+ئایا پۆرتێک کراوەیە؟	هل المنفذ مفتوح؟	Is a port open?
+IPی گشتی و شوێنی تۆڕەکەت	عنوان IP العام وموقع شبكتك	Your public IP and network location
+ئایا وێبسایتێک کار دەکات؟	هل الموقع يعمل؟	Is a website working?
+کۆمپیوتەرێک لە دوورەوە هەڵبکە (Wake on LAN	تشغيل حاسوب عن بُعد (Wake on LAN	Turn on a computer remotely (Wake on LAN
+دۆزینەوەی ئامێرەکانی ناو تۆڕی وایفایەک کە پێوەی بەستراویت	اكتشاف الأجهزة في شبكة الواي فاي المتصل بها	Find devices on the Wi-Fi network you are connected to
+ناونیشان	العنوان	Address
+چاوەڕێ بکە…	انتظر…	Please wait…
+دەستپێکردن	ابدأ	Start
+تێکڕای Ping	متوسط Ping	Average ping
+✅ بۆ یاری و ڤیدیۆکۆڵ باشە	✅ جيد للألعاب ومكالمات الفيديو	✅ Good for gaming and video calls
+⚠ مامناوەند	⚠ متوسط	⚠ Average
+❌ بۆ یاری خراپە	❌ سيئ للألعاب	❌ Bad for gaming
+✅ پۆرتی	✅ المنفذ	✅ Port
+کراوەیە لە	مفتوح على	is open on
+❌ پۆرتی	❌ المنفذ	❌ Port
+داخراوە یان ناگات	مغلق أو لا يمكن الوصول إليه	is closed or unreachable
+✅ کار دەکات — کۆد	✅ يعمل — الرمز	✅ Working — code
+✅ پاکێتی Wake on LAN نێردرا	✅ تم إرسال حزمة Wake on LAN	✅ Wake on LAN packet sent
+❌ MAC هەڵەیە	❌ عنوان MAC خاطئ	❌ Invalid MAC
+تەواو	تم	Done
+پەنجەمۆر بەکاربهێنە	استخدم البصمة	Use your fingerprint
+فەرمانێک بڵێ…	قل أمراً…	Say a command…
+هۆتسپۆت	نقطة الاتصال	Hotspot
+خێرایی	السرعة	Speed
+ئامێر	جهاز	device
+خێزان	العائلة	Family
+داتا	البيانات	Data
+کردارە خێراکان	إجراءات سريعة	Quick actions
+ڕێکخستن	ضبط	Optimize
+گەڕان	بحث	Search
+داگرتن	التنزيل	Download
+ناردن	الرفع	Upload
+هەر تاقیکردنەوەیەک نزیکەی ٢٠-٨٠ MB داتا بەکاردەهێنێت	كل اختبار يستهلك حوالي 20-80 ميغابايت	Each test uses about 20-80 MB of data
+داگرتن Mbps	التنزيل Mbps	Download Mbps
+ناردن Mbps	الرفع Mbps	Upload Mbps
+بۆ چی باشە؟	لماذا يصلح؟	What is it good for?
+ڤیدیۆی 4K	فيديو 4K	4K video
+باشە	جيد	Good
+خاوە	بطيء	Slow
+ڤیدیۆی HD	فيديو HD	HD video
+یاری ئۆنلاین (PUBG	الألعاب أونلاين (PUBG	Online gaming (PUBG
+مامناوەند	متوسط	Average
+خراپە	سيئ	Bad
+پەیوەندی ڤیدیۆیی	مكالمات الفيديو	Video calls
+تاقیکردنەوەی خۆکار	اختبار تلقائي	Automatic test
+هەر کاتژمێرێک جارێک — داتا بەکاردەهێنێت	مرة كل ساعة — يستهلك البيانات	Once every hour — uses data
+مێژووی خێرایی	سجل السرعة	Speed history
+باشترین کات و جۆری تۆڕ	أفضل وقت ونوع الشبكة	Best time and network type
+خێراترین کاتژمێر	أسرع ساعة	Fastest hour
+خاوترین کاتژمێر	أبطأ ساعة	Slowest hour
+تێکڕای	متوسط	Average
+بۆ ئەنجامی وردتر، لە کاتە جیاوازەکاندا تاقیکردنەوە بکە	لنتائج أدق، اختبر في أوقات مختلفة	For more accurate results, test at different times
+دوایین ئەنجامەکان	آخر النتائج	Latest results
+DNSی ئێستای مۆبایل	DNS الحالي للهاتف	Phone's current DNS
+خۆکار	تلقائي	Automatic
+کوژاوە (DNSی کۆمپانیا	متوقف (DNS الشركة	Off (carrier DNS
+DNSی ئامێرەکانی هۆتسپۆت	DNS أجهزة نقطة الاتصال	Hotspot devices' DNS
+پشکنین…	جارٍ الفحص…	Checking…
+پشکنینی هەموو DNSەکان	فحص جميع خوادم DNS	Test all DNS servers
+خێراترین بۆ تۆ	الأسرع لك	Fastest for you
+کار ناکات	لا يعمل	Not working
+دانان بۆ مۆبایل	تعيين للهاتف	Set for phone
+دانرا بۆ مۆبایلەکەت	تم تعيينه لهاتفك	was set on your phone
+بۆ هۆتسپۆت	لنقطة الاتصال	For hotspot
+ئامێرەکانی هۆتسپۆت ئێستا	أجهزة نقطة الاتصال تستخدم الآن	Hotspot devices now use
+بەکاردەهێنن		
+گەڕانەوە بۆ DNSی کۆمپانیا (Off	العودة إلى DNS الشركة (Off	Back to carrier DNS (Off
+Private DNS کوژایەوە	تم إيقاف Private DNS	Private DNS turned off
+تێبینی: DNS خێرایی داگرتن زیاد ناکات، تەنیا وێبسایتەکان زووتر دەکاتەوە. ئەگەر هەستت کرد خاوتر بووە، بیگەڕێنەوە بۆ Off	ملاحظة: DNS لا يزيد سرعة التنزيل، بل يفتح المواقع أسرع فقط. إذا شعرت بالبطء أعده إلى Off	Note: DNS doesn't increase download speed, it only opens websites faster. If it feels slower, set it back to Off
+هۆتسپۆت چالاکە	نقطة الاتصال تعمل	Hotspot is on
+هۆتسپۆت کوژاوەتەوە	نقطة الاتصال متوقفة	Hotspot is off
+ڕووت ✓	روت ✓	Root ✓
+بێ ڕووت	بدون روت	No root
+ئەم خولە	هذه الدورة	This cycle
+تۆڕ	الشبكة	Network
+ڕێکخستنی ئینتەرنێت	ضبط الإنترنت	Internet optimizer
+باشترین ڕێکخستن بە یەک دەست لێدان	أفضل إعدادات بلمسة واحدة	Best settings in one tap
+هەڵکردن، وشەی نهێنی، QR، خشتە، باند	التشغيل، كلمة المرور، QR، الجدول، النطاق	On/off, password, QR, schedule, band
+Download، Upload، Ping، Jitter و مێژوو	Download، Upload، Ping، Jitter والسجل	Download, Upload, Ping, Jitter and history
+خێراترین DNS بدۆزەرەوە و دایبنێ	اعثر على أسرع DNS واضبطه	Find and set the fastest DNS
+هێزی ئیشارەت، تاوەر و باشترین شوێن	قوة الإشارة، البرج وأفضل مكان	Signal strength, tower and best spot
+Ping، Traceroute، پۆرت، IP، Wake on LAN	Ping، Traceroute، المنفذ، IP، Wake on LAN	Ping, Traceroute, Port, IP, Wake on LAN
+بەکارهێنان	الاستخدام	Usage
+پاکێج، پێشبینی، ئاگادارکردنەوە	الباقة، التوقع، التنبيهات	Plan, forecast, alerts
+داتای ئەپەکان و فایەروۆڵ	بيانات التطبيقات والجدار الناري	App data and firewall
+ڕاپۆرتی هەفتانە، PDF، تێچوو	تقرير أسبوعي، PDF، التكلفة	Weekly report, PDF, cost
+گەڕان لە سایتەکانی هەموو ئامێرەکان	البحث في مواقع جميع الأجهزة	Search sites of all devices
+گەرمی و پاتری لە کاتی هۆتسپۆت	الحرارة والبطارية أثناء نقطة الاتصال	Heat and battery while hotspot is on
+پاراستن و ڕێکخستن	الحماية والإعدادات	Protection and settings
+فایەروۆڵ، VPN، ڕێکلام، تۆماری ئاسایش	الجدار الناري، VPN، الإعلانات، سجل الأمان	Firewall, VPN, ads, security log
+کۆنترۆڵ لە دوورەوە و ڕاپۆرتی ڕۆژانە	التحكم عن بُعد والتقرير اليومي	Remote control and daily report
+ڕووکار، زمان، قوفڵ، پاشەکەوت	المظهر، اللغة، القفل، النسخ الاحتياطي	Appearance, language, lock, backup
+گەشتیار یوسف و تیمی پرۆفیسۆر	گەشتیار یوسف وفريق البروفيسور	Gashtiar Yusuf and the Professor team
+گەڕان بە ناو، IP یان MAC…	ابحث بالاسم أو IP أو MAC…	Search by name, IP or MAC…
+هەموو	الكل	All
+بەستراو	متصل	Online
+بلۆک	محظور	Blocked
+تەنیا ئامێرە ناسراوەکان	الأجهزة المعروفة فقط	Known devices only
+ئامێری نوێ بلۆک دەبێت تا ڕێگەی پێدەدەیت (لیستی سپی	الأجهزة الجديدة تُحظر حتى تسمح لها (القائمة البيضاء	New devices are blocked until you allow them (whitelist
+قوفڵی کاتی (١ کاتژمێر	قفل مؤقت (ساعة واحدة	Temporary lock (1 hour
+چالاکە تا	مفعّل حتى	Active until
+تەنیا ئامێرە ناسراوەکان کار دەکەن	تعمل الأجهزة المعروفة فقط	Only known devices work
+هیچ ئامێرێک نییە. کاتێک کەسێک بە هۆتسپۆتەکەت دەبەسترێتەوە لێرە دەردەکەوێت	لا توجد أجهزة. عندما يتصل أحد بنقطة الاتصال سيظهر هنا	No devices. When someone connects to your hotspot it will appear here
+ئەم ئامێرە نەدۆزرایەوە	لم يتم العثور على هذا الجهاز	Device not found
+بەستراوە	متصل	Connected
+نەبەستراو	غير متصل	Offline
+ناسراو	معروف	Known
+MACی گۆڕاو	MAC عشوائي	Random MAC
+ناوی ئامێر	اسم الجهاز	Device name
+یەکەم جار	أول مرة	First seen
+ماوەی بەستنەوە	مدة الاتصال	Connected for
+لابردنی بلۆک	إلغاء الحظر	Unblock
+بلۆککردن	حظر	Block
+ئەمڕۆ	اليوم	Today
+کات	الوقت	Time
+خێرایی ڕاستەوخۆ	السرعة المباشرة	Live speed
+تێچوو	التكلفة	Cost
+دینار	دينار	IQD
+ڕێکخستنەکان	الإعدادات	Settings
+ناو	الاسم	Name
+دانان	تعيين	Set
+پرۆفایلی خێزان	ملف العائلة	Family profile
+هیچ	لا شيء	None
+ئامێری ناسراو (لیستی سپی	جهاز معروف (القائمة البيضاء	Known device (whitelist
+لیستی ڕەش	القائمة السوداء	Blacklist
+هەمیشە بلۆک، تەنانەت دوای گۆڕینی وشەی نهێنی	محظور دائماً، حتى بعد تغيير كلمة المرور	Always blocked, even after changing the password
+پێشخستن	الأولوية	Priority
+ئەم ئامێرە خێرایی زیاتر وەردەگرێت، ئەوانی تر سنووردار دەکرێن	يحصل هذا الجهاز على سرعة أكبر، ويتم تقييد الباقي	This device gets more speed, others are limited
+سنووری خێرایی	حد السرعة	Speed limit
+بێسنوور	بلا حد	Unlimited
+سنووری داتا (بۆ هەر خولێک	حد البيانات (لكل دورة	Data limit (per cycle
+سنووری کاتی ڕۆژانە	حد الوقت اليومي	Daily time limit
+سنووری کات بۆ ئەپەکان	حد الوقت للتطبيقات	App time limits
+بۆ نموونە TikTok تەنیا ١ کاتژمێر	مثلاً TikTok ساعة واحدة فقط	e.g. TikTok only 1 hour
+سایتە بلۆککراوەکان	المواقع المحظورة	Blocked sites
+کاتی زیادە (پاداشت	وقت إضافي (مكافأة	Extra time (reward
+خولەک	دقيقة	min
+زیادکردنی کات وەک خەڵات	إضافة وقت كمكافأة	Add time as a reward
+دۆخی میوان	وضع الضيف	Guest mode
+تا	حتى	until
+کاتی و بە سنووری داتا	مؤقت ومع حد للبيانات	Temporary with a data limit
+دەنگی بەستنەوە	صوت الاتصال	Connect sound
+کۆمپیوتەرەکە لە دوورەوە هەڵبکە	شغّل الحاسوب عن بُعد	Turn the computer on remotely
+هێڵی کاتی ئەمڕۆ	الخط الزمني لليوم	Today's timeline
+چ کاتێک ئینتەرنێتی بەکارهێناوە	متى استخدم الإنترنت	When the internet was used
+٧ ڕۆژی ڕابردوو	آخر 7 أيام	Last 7 days
+کاتی ئەپەکان ئەمڕۆ	وقت التطبيقات اليوم	App time today
+خ	د	m
+جۆری سایتەکان	أنواع المواقع	Site categories
+زۆرترین ٢٠ سایت (٧ ڕۆژ	أكثر 20 موقعاً (7 أيام	Top 20 sites (7 days
+مێژوو	السجل	History
+هێشتا هیچ سایتێک تۆمار نەکراوە	لم يتم تسجيل أي موقع بعد	No sites recorded yet
+مێژووی بەستنەوە	سجل الاتصال	Connection history
+هیچ تۆمارێک نییە	لا توجد سجلات	No records
+بەسترایەوە	اتصل	Connected
+پچڕا	انقطع	Disconnected
+سڕینەوەی ئەم ئامێرە لە لیست	حذف هذا الجهاز من القائمة	Remove this device from the list
+بۆ نموونە: مۆبایلی برام	مثلاً: هاتف أخي	e.g. My brother's phone
+سنووری خێرایی (KB/s	حد السرعة (KB/s	Speed limit (KB/s
+0 = بێسنوور	0 = بلا حد	0 = unlimited
+250 KB/s ≈ 2 Mbps — بۆ یوتیوبی 480p بەسە	250 KB/s ≈ 2 Mbps — يكفي ليوتيوب 480p	250 KB/s ≈ 2 Mbps — enough for YouTube 480p
+سنووری داتا (MB	حد البيانات (MB	Data limit (MB
+5000 = 5 GB. کاتێک تەواو بوو خۆکار بلۆک دەبێت	5000 = 5 GB. عند انتهائه يُحظر تلقائياً	5000 = 5 GB. Blocked automatically when used up
+سنووری کاتی ڕۆژانە (خولەک	حد الوقت اليومي (دقيقة	Daily time limit (minutes
+180 = ٣ کاتژمێر	180 = 3 ساعات	180 = 3 hours
+سنووری ئەپەکان	حدود التطبيقات	App limits
+ئەپەکان	التطبيقات	Apps
+tiktok.com, TikTok, یاری	tiktok.com, TikTok, ألعاب	tiktok.com, TikTok, Games
+سایت، ناوی ئەپ یان جۆر بنووسە، بە کۆما جیا بکەرەوە	اكتب موقعاً أو اسم تطبيق أو فئة، وافصل بفاصلة	Type a site, app name or category, separated by commas
+کاتی زیادە بۆ ئەمڕۆ	وقت إضافي لليوم	Extra time for today
+15 خولەک	15 دقيقة	15 min
+30 خولەک	30 دقيقة	30 min
+60 خولەک	60 دقيقة	60 min
+لابردن	إزالة	Remove
+١ کاتژمێر • 500 MB	ساعة • 500 MB	1 hour • 500 MB
+٣ کاتژمێر • 1 GB	3 ساعات • 1 GB	3 hours • 1 GB
+١ ڕۆژ • 2 GB	يوم • 2 GB	1 day • 2 GB
+لابردنی دۆخی میوان	إلغاء وضع الضيف	Remove guest mode
+پرۆفایل	الملف	Profile
+تاقیکردنەوەی خێرایی پێشوو…	اختبار السرعة قبل…	Testing speed before…
+دانانی ڕێکخستنەکان…	تطبيق الإعدادات…	Applying settings…
+تاقیکردنەوەی خێرایی دواتر…	اختبار السرعة بعد…	Testing speed after…
+باشترین ڕێکخستن بۆ ئینتەرنێتەکەت	أفضل إعدادات لإنترنتك	Best settings for your internet
+DNS، TCP، Data Saver و ڕێکخستنەکانی تۆڕ دەپشکنێت و باشترینیان دادەنێت. هەموو شتێک دەگەڕێتەوە	يفحص DNS وTCP وData Saver وإعدادات الشبكة ويطبق الأفضل. يمكن التراجع عن كل شيء	Checks DNS, TCP, Data Saver and network settings and applies the best. Everything can be undone
+✨  باشترین ڕێکخستن دابنێ	✨  طبّق أفضل الإعدادات	✨  Apply best settings
+گەڕاندنەوە	استعادة	Restore
+بەراوردی خێرایی پێش و پاش	مقارنة السرعة قبل وبعد	Compare speed before and after
+دوو جار خێرایی دەپشکنێت (نزیکەی ٥٠-١٥٠ MB داتا	يختبر السرعة مرتين (حوالي 50-150 MB	Tests speed twice (about 50-150 MB of data
+ئەم بەشە پێویستی بە ڕووتە. لە KernelSU ڕێگە بە Wifi+ بدە	هذا القسم يحتاج روت. امنح Wifi+ الصلاحية في KernelSU	This section needs root. Allow Wifi+ in KernelSU
+ئەنجام	النتيجة	Result
+پێش و پاش	قبل وبعد	Before and after
+خێرایی مۆبایل بەپێی کات دەگۆڕێت، بۆیە جیاوازییەکی بچووک ئاساییە	سرعة الجوال تتغير مع الوقت، لذا الفرق الصغير طبيعي	Mobile speed changes over time, so a small difference is normal
+پشکنینی ڕێکخستنەکان	فحص الإعدادات	Settings check
+نوێکردنەوە	تحديث	Refresh
+ئێستا	الآن	Now
+باشترین	الأفضل	Best
+کردنەوە	فتح	Open
+کوژاندنەوە	إيقاف	Turn off
+چالاککردن	تفعيل	Enable
+ڕاستگۆیی: ئەم ڕێکخستنانە خێرایی تاوەر یان پاکێجەکەت زیاد ناکەن. کارەکەیان ئەوەیە کە مۆبایلەکەت باشترین سوود لەو خێراییە وەربگرێت کە هەتە: وێبسایتەکان زووتر دەکرێنەوە، Ping جێگیرتر دەبێت و هیچ ڕێکخستنێکی سیستەم خێراییەکە کەم ناکاتەوە	بصراحة: هذه الإعدادات لا تزيد سرعة البرج أو باقتك. عملها أن يستفيد هاتفك أفضل استفادة من السرعة المتاحة: تفتح المواقع أسرع، ويصبح Ping أكثر ثباتاً، ولا يبطئ أي إعداد في النظام السرعة	Honestly: these settings don't increase your tower or plan speed. They make your phone get the most out of the speed you have: sites open faster, ping is steadier and no system setting slows it down
+پرسیاری DNS	استعلامات DNS	DNS queries
+بلۆککراو	محظور	Blocked
+پاراستن	الحماية	Security
+بلۆکی سایتە مەترسیدارەکان	حظر المواقع الخطرة	Block dangerous sites
+ڤایرۆس، فیشینگ و سایتی «UCی بێبەرامبەر»	الفيروسات والتصيد ومواقع «UC مجاناً»	Malware, phishing and "free UC" sites
+بلۆکی ڕێکلام	حظر الإعلانات	Block ads
+بۆ هەموو ئامێرەکانی هۆتسپۆت	لجميع أجهزة نقطة الاتصال	For all hotspot devices
+بلۆکی VPN و DNSی شاراوە	حظر VPN وDNS المخفي	Block VPN and hidden DNS
+بلۆکی تۆرێنت	حظر التورنت	Block torrents
+داگرتنی گەورە بە BitTorrent	التنزيلات الكبيرة عبر BitTorrent	Big downloads via BitTorrent
+سنووردارکردنی داگرتنی گەورە	تقييد التنزيلات الكبيرة	Limit big downloads
+ئەگەر ئامێرێک ١ خولەک بە خێرایی	إذا نزّل جهاز لمدة دقيقة بسرعة	If a device downloads for 1 minute at
+KB/s دابگرێت، بۆ ١٠ خولەک دەکرێتە	KB/s، تصبح سرعته لمدة 10 دقائق	KB/s, it is limited for 10 minutes to
+دەستپێک	البداية	Trigger
+سنوور	الحد	Limit
+بلۆکی ئەپدەیتی گەورە	حظر التحديثات الكبيرة	Block big updates
+ئەپدەیتی ویندۆز، یاری و سیستەم لەسەر هۆتسپۆت	تحديثات ويندوز والألعاب والنظام عبر نقطة الاتصال	Windows, game and system updates over hotspot
+دۆخی پاشەکەوتی داتا	وضع توفير البيانات	Data saver mode
+خێرایی هەر ئامێرێک بۆ ~1.6 Mbps (بەسە بۆ ڤیدیۆی 480p	سرعة كل جهاز ~1.6 Mbps (تكفي لفيديو 480p	Each device ~1.6 Mbps (enough for 480p video
+ئاگادارکردنەوەکان	التنبيهات	Notifications
+ئامێری نوێ	جهاز جديد	New device
+ئامێری نەناسراو	جهاز غير معروف	Unknown device
+لە دۆخی لیستی سپیدا	في وضع القائمة البيضاء	In whitelist mode
+ناسینەوەی VPN	كشف VPN	VPN detection
+تۆماری ئاسایش	سجل الأمان	Security log
+هەموو ڕووداوەکان	كل الأحداث	All events
+هیچ ڕووداوێکی ئاسایش نییە ✓	لا توجد أحداث أمنية ✓	No security events ✓
+خێرایی دەستپێک (KB/s	سرعة البداية (KB/s	Trigger speed (KB/s
+ڕووکار	الواجهة	Interface
+هەڵیبکە بۆ بینینی ئامێرەکان	شغّلها لرؤية الأجهزة	Turn it on to see devices
+WPA3 پێشنیار دەکرێت	يُنصح بـ WPA3	WPA3 recommended
+ناوی تۆڕ (SSID	اسم الشبكة (SSID	Network name (SSID
+وشەی نهێنی	كلمة المرور	Password
+زۆر لاواز	ضعيفة جداً	Very weak
+لاواز	ضعيفة	Weak
+باش	جيد	Good
+بەهێز	قوية	Strong
+وشەی نهێنیی بەهێز	كلمة مرور قوية	Strong password
+شاردنەوە	إخفاء	Hide
+پیشاندان	إظهار	Show
+باند	النطاق	Band
+2.4GHz دوورتر دەگات، 5GHz خێراترە بەڵام دووری کەمترە	2.4GHz يصل أبعد، و5GHz أسرع لكن مداه أقصر	2.4GHz reaches farther, 5GHz is faster but shorter range
+جۆری پاراستن	نوع الحماية	Security type
+WPA3 پارێزراوترە، بەڵام ئامێرە کۆنەکان پشتیوانی ناکەن. WPA2/WPA3 هەردووکیان قبووڵ دەکات	WPA3 أكثر أماناً لكن الأجهزة القديمة لا تدعمه. WPA2/WPA3 يقبل الاثنين	WPA3 is more secure but old devices don't support it. WPA2/WPA3 accepts both
+پاشەکەوت و هەڵکردن	حفظ وتشغيل	Save and turn on
+پێویستی بە ڕووتە	يحتاج روت	Needs root
+سیستەمەکەت ڕێگە بەم فەرمانە نادات. لە ڕێکخستنەکانی مۆبایلەوە هەڵیبکە	نظامك لا يسمح بهذا الأمر. شغّلها من إعدادات الهاتف	Your system doesn't allow this command. Turn it on from phone settings
+نێردرا ✓ (چەند چرکەیەک چاوەڕێ بکە	تم الإرسال ✓ (انتظر بضع ثوانٍ	Sent ✓ (wait a few seconds
+ڕێکخستنی سیستەم	إعدادات النظام	System settings
+تێبینی: هەڵکردن و گۆڕینی وشەی نهێنی بە ڕووت تاقیکارییە و لەسەر هەموو مۆبایلێک کار ناکات. ئەگەر کاری نەکرد، دوگمەی «ڕێکخستنی سیستەم» بەکاربهێنە	ملاحظة: التشغيل وتغيير كلمة المرور عبر الروت تجريبي ولا يعمل على كل الهواتف. إن لم يعمل استخدم زر «إعدادات النظام»	Note: turning on and changing the password with root is experimental and doesn't work on every phone. If it fails, use the "System settings" button
+QR کۆد بۆ بەستنەوە	رمز QR للاتصال	QR code to connect
+بە کامێرای مۆبایلەکەی تر سکانی بکە — پێویست بە نووسینی وشەی نهێنی ناکات	امسحه بكاميرا الهاتف الآخر — بدون كتابة كلمة المرور	Scan it with the other phone's camera — no need to type the password
+خۆکاری	التلقائية	Automation
+خشتەی هەڵکردن و کوژاندنەوە	جدول التشغيل والإيقاف	On/off schedule
+کوژاندنەوە کاتێک کەس بەستراو نییە	إيقاف عند عدم اتصال أحد	Turn off when nobody is connected
+کوژاوە	متوقف	Off
+گۆڕینی وشەی نهێنی هەموو هەفتەیەک	تغيير كلمة المرور كل أسبوع	Change password every week
+وشە نهێنییە نوێیەکە بۆت دەنێردرێت (ئاگادارکردنەوە/تێلێگرام	تُرسل لك كلمة المرور الجديدة (إشعار/تيليجرام	The new password is sent to you (notification/Telegram
+شاردنەوەی ناوی تۆڕ	إخفاء اسم الشبكة	Hide network name
+لە ڕێکخستنی سیستەمی سامسۆنگدا: Mobile Hotspot ← Configure ← Hidden network	في إعدادات سامسونج: Mobile Hotspot ← Configure ← Hidden network	In Samsung settings: Mobile Hotspot → Configure → Hidden network
+مێژووی هۆتسپۆت	سجل نقطة الاتصال	Hotspot history
+هەڵکرا	شُغّلت	Turned on
+کوژایەوە	أُوقفت	Turned off
+خشتە	الجدول	Schedule
+بە بەتاڵی بیهێڵەرەوە بۆ لابردن	اتركه فارغاً للإزالة	Leave empty to remove
+کوژاندنەوە دوای (خولەک	إيقاف بعد (دقيقة	Turn off after (minutes
+0 = کوژاوە	0 = متوقف	0 = off
+زانیاری ئیشارەت بەردەست نییە. ڕێگەی شوێن (Location) بە ئەپەکە بدە	معلومات الإشارة غير متاحة. امنح التطبيق إذن الموقع (Location	Signal info not available. Give the app Location permission
+جۆری تۆڕ	نوع الشبكة	Network type
+کۆمپانیا	الشركة	Operator
+ژمارەی تاوەر (CI	رقم البرج (CI	Tower ID (CI
+دووری لە تاوەر (نزیکەیی	المسافة عن البرج (تقريباً	Distance to tower (approx.
+هێزی ئیشارەت (٢٤ کاتژمێر	قوة الإشارة (24 ساعة	Signal strength (24 hours
+هەتا بەرزتر بێت باشترە. هەر خولەکێک تۆمار دەکرێت	كلما ارتفعت كان أفضل. يُسجل كل دقيقة	Higher is better. Recorded every minute
+نەخشەی ئیشارەتی ماڵەکەت	خريطة الإشارة في منزلك	Signal map of your home
+بڕۆ بۆ هەر ژوورێک، ناوەکەی بنووسە و تۆماری بکە. پاشان باشترین شوێن بۆ مۆبایلەکەت دەبینیت	اذهب إلى كل غرفة، اكتب اسمها وسجّل. ثم سترى أفضل مكان لهاتفك	Go to each room, type its name and record. Then you'll see the best spot for your phone
+بۆ نموونە: ژووری نووستن	مثلاً: غرفة النوم	e.g. Bedroom
+تۆمارکردن…	جارٍ التسجيل…	Recording…
+تۆمارکردنی ئیشارەتی ئێرە	سجّل الإشارة هنا	Record signal here
+نایاب	ممتازة	Excellent
+بەکارهاتوو	مستخدم	Used
+لە	من	of
+پاکێجەکەت دیاری بکە	حدد باقتك	Set your plan
+ماوە	المتبقي	Left
+نوێبوونەوە	التجديد	Renews in
+ڕۆژی تر	أيام	days
+سەرچاوە: سیستەمی ئەندرۆید	المصدر: نظام أندرويد	Source: Android system
+سەرچاوە: Wifi+ (لە کاتی دابەزاندنەوە	المصدر: Wifi+ (منذ التثبيت	Source: Wifi+ (since install
+تێکڕای ڕۆژانە	المعدل اليومي	Daily average
+پێشبینی خول	توقع الدورة	Cycle forecast
+بەم شێوەیە بەکارهێنان، داتاکەت لە ماوەی	بهذا الاستخدام، ستنتهي بياناتك خلال	At this rate, your data will run out in
+ڕۆژدا تەواو دەبێت، پێش نوێبوونەوە	أيام، قبل التجديد	days, before renewal
+بەم شێوەیە بەکارهێنان، داتاکەت تا نوێبوونەوە بەس دەکات	بهذا الاستخدام، تكفي بياناتك حتى التجديد	At this rate, your data will last until renewal
+بەراوردی مانگەکان	مقارنة الأشهر	Month comparison
+خولی پێشوو	الدورة السابقة	Previous cycle
+زیاتر	أكثر	more
+کەمتر	أقل	less
+٣٠ ڕۆژی ڕابردوو	آخر 30 يوماً	Last 30 days
+ئاماری کاتژمێرەکان	إحصاء الساعات	Hourly stats
+زۆرترین بەکارهێنان: کاتژمێر	أعلى استخدام: الساعة	Peak usage: hour
+ڕێکخستنی پاکێج	إعدادات الباقة	Plan settings
+قەبارەی پاکێج	حجم الباقة	Plan size
+دیاری نەکراوە	غير محدد	Not set
+ڕۆژی نوێبوونەوە	يوم التجديد	Renewal day
+ی مانگ	من الشهر	of the month
+نرخی هەر گیگایەک	سعر كل غيغابايت	Price per GB
+ئاگادارکردنەوە لە	تنبيه عند	Alert at
+بەکارهێنانی نائاسایی	استخدام غير طبيعي	Unusual usage
+ئاگادارکردنەوە ئەگەر لە یەک کاتژمێردا زیاتر لەمە بەکاربێت	تنبيه إذا استُخدم أكثر من هذا في ساعة واحدة	Alert if more than this is used in one hour
+تێچووی هەر ئامێرێک	تكلفة كل جهاز	Cost per device
+قەبارەی پاکێج (GB	حجم الباقة (GB	Plan size (GB
+ڕۆژی نوێبوونەوە (1-28	يوم التجديد (1-28	Renewal day (1-28
+نرخی هەر گیگایەک (دینار	سعر الغيغابايت (دينار	Price per GB (IQD
+ئاگادارکردنەوە لە چەند	التنبيه عند كم	Alert at what
+سنووری کاتژمێرێک (MB	حد الساعة (MB	Hourly limit (MB
+Hotspot (ئامێرەکانی تر	نقطة الاتصال (الأجهزة الأخرى	Hotspot (other devices
+ئەپە سڕاوەکان	التطبيقات المحذوفة	Removed apps
+سیستەمی ئەندرۆید	نظام أندرويد	Android system
+ئەم لیستە ئەوە پیشان دەدات کام ئەپ لەم خولەدا زۆرترین داتای مۆبایلی بەکارهێناوە. بە کوژاندنەوەی سویچەکە، ئەو ئەپە ناتوانێت داتای مۆبایل بەکاربهێنێت (فایەروۆڵ	تُظهر هذه القائمة أي التطبيقات استهلكت أكثر بيانات الجوال في هذه الدورة. بإيقاف المفتاح لا يستطيع التطبيق استخدام بيانات الجوال (جدار ناري	This list shows which apps used the most mobile data this cycle. Turn off the switch and that app can't use mobile data (firewall
+بارکردن…	جارٍ التحميل…	Loading…
+زانیاری بەردەست نییە. ڕێگەی Usage access بدە بە Wifi	لا توجد بيانات. امنح Usage access لتطبيق Wifi	No data. Give Usage access to Wifi
+زۆر گەرم	ساخنة جداً	Overheating
+تێکچووە	تالفة	Dead
+ڤۆڵتی زۆر	جهد زائد	Over-voltage
+سارد	باردة	Cold
+نەزانراو	غير معروف	Unknown
+پاتری • شەحن دەبێت	البطارية • قيد الشحن	Battery • charging
+پاتری	البطارية	Battery
+گەرمی پاتری	حرارة البطارية	Battery temp
+تەندروستی	الصحة	Health
+ڤۆڵت	الجهد	Voltage
+گەرمی پرۆسێسەر	حرارة المعالج	CPU temp
+کوژاندنەوەی خۆکاری هۆتسپۆت	إيقاف نقطة الاتصال تلقائياً	Auto turn off hotspot
+کاتێک مۆبایلەکە زۆر گەرم دەبێت	عندما يسخن الهاتف كثيراً	When the phone gets too hot
+سنووری گەرمی	حد الحرارة	Temperature limit
+ئامۆژگاری: هۆتسپۆت مۆبایل گەرم دەکات. لە کاتی شەحنکردندا بەکارهێنانی زۆر زیان بە پاتری دەگەیەنێت. مۆبایلەکە لە شوێنێکی فێنک دابنێ و کەیسەکەی لابە	نصيحة: نقطة الاتصال تسخّن الهاتف. الاستخدام الكثيف أثناء الشحن يضر البطارية. ضع الهاتف في مكان بارد وانزع الغطاء	Tip: hotspot heats the phone. Heavy use while charging harms the battery. Keep the phone somewhere cool and remove the case
+سنووری گەرمی (°C	حد الحرارة (°C	Temperature limit (°C
+کۆنترۆڵی خێزان	التحكم العائلي	Family control
+کات، سایت و ئەپەکانی منداڵەکانت ڕێکبخە	نظّم وقت أطفالك ومواقعهم وتطبيقاتهم	Manage your kids' time, sites and apps
+▶ بەردەوامبوون	▶ استئناف	▶ Resume
+⏸ ڕاگرتنی هەمووان	⏸ إيقاف الجميع	⏸ Pause everyone
+🌐 مێژووی سایتەکان	🌐 سجل المواقع	🌐 Site history
+بلۆکی سایتی گەورەساڵان	حظر مواقع البالغين	Block adult sites
+بۆ هەموو ئامێرەکان	لكل الأجهزة	For all devices
+SafeSearch بە زۆرەملێ	فرض SafeSearch	Force SafeSearch
+گووگڵ، یوتیوب و بینگ لە دۆخی پارێزراودا	جوجل ويوتيوب وبينج في الوضع الآمن	Google, YouTube and Bing in safe mode
+تۆمارکردنی سایتەکان	تسجيل المواقع	Log sites
+ناوی ئەو سایتانەی هەر ئامێرێک دەیکاتەوە	أسماء المواقع التي يفتحها كل جهاز	Names of sites each device opens
+ئاگادارکردنەوەی سایتی بلۆککراو	تنبيه المواقع المحظورة	Blocked site alerts
+کاتێک کەسێک هەوڵی کردنەوەی سایتێکی بلۆککراو دەدات	عندما يحاول أحد فتح موقع محظور	When someone tries to open a blocked site
+ئاگادارکردنەوەی نیوەشەو	تنبيه منتصف الليل	Midnight alert
+ئەگەر ئامێرێک لە نێوان ١٢ تا ٥ی بەیانی بەکاربێت	إذا استُخدم جهاز بين 12 و5 صباحاً	If a device is used between 12 and 5 AM
+بلۆکی VPN	حظر VPN	Block VPN
+ڕێگە نادات کەس بە VPN خۆی بشارێتەوە	يمنع أي أحد من الاختباء عبر VPN	Stops anyone hiding behind a VPN
+پرۆفایلەکان	الملفات	Profiles
+زیادکردن	إضافة	Add
+پرۆفایلێک دروست بکە، بۆ نموونە «برام»، پاشان ئامێرەکانی بۆ زیاد بکە	أنشئ ملفاً، مثلاً «أخي»، ثم أضف أجهزته	Create a profile, e.g. "My brother", then add their devices
+کاتی نووستن	وقت النوم	Bedtime
+کاتی خوێندن	وقت الدراسة	Study time
+ئۆنلاین	متصل	Online
+ئامێرە بەستراوەکان ئێستا	الأجهزة المتصلة الآن	Devices connected now
+هیچ ئامێرێک بەستراو نییە	لا يوجد جهاز متصل	No device connected
+بێ پرۆفایل	بدون ملف	No profile
+ئامۆژگاری: باشترە بە منداڵەکانت بڵێیت کە ئینتەرنێتی ماڵەوە ڕێکخراوە. ئەمە متمانە دروست دەکات و کاریگەرتریشە	نصيحة: من الأفضل أن تخبر أطفالك أن إنترنت المنزل منظم. هذا يبني الثقة وأكثر فعالية	Tip: it's better to tell your kids the home internet is managed. It builds trust and works better
+پرۆفایلی نوێ	ملف جديد	New profile
+ناو، بۆ نموونە: برام	الاسم، مثلاً: أخي	Name, e.g. My brother
+پرۆفایل نەدۆزرایەوە	لم يتم العثور على الملف	Profile not found
+خشتەی کات	جدول الوقت	Time schedule
+ئینتەرنێت لەم کاتەدا دەبڕدرێت	يُقطع الإنترنت في هذا الوقت	Internet is cut during this time
+سۆشیاڵ میدیا، ڤیدیۆ و یاری دادەخرێن	تُغلق وسائل التواصل والفيديو والألعاب	Social media, video and games are closed
+خوێندنی توند	دراسة صارمة	Strict study
+تەنیا سایتە خوێندنییەکان کار دەکەن	تعمل المواقع التعليمية فقط	Only educational sites work
+ڕەنگ	اللون	Color
+ئامێرەکانی ئەم پرۆفایلە	أجهزة هذا الملف	Devices in this profile
+هیچ ئامێرێک نییە	لا توجد أجهزة	No devices
+کاتی بەکارهێنان (٧ ڕۆژ	وقت الاستخدام (7 أيام	Usage time (7 days
+سڕینەوەی پرۆفایل	حذف الملف	Delete profile
+نیلی	نيلي	Indigo
+شین	أزرق	Blue
+فیرۆزەیی	فيروزي	Teal
+سەوز	أخضر	Green
+پرتەقاڵی	برتقالي	Orange
+پەمەیی	وردي	Pink
+مۆر	بنفسجي	Purple
+سوور	أحمر	Red
+پاشەکەوت	حفظ	Save
+پاشگەزبوونەوە	إلغاء	Cancel
+داخستن	إغلاق	Close
+ئەمە کورتەی تۆڕەکەتە بۆ ئەمڕۆ	هذا ملخص شبكتك لليوم	Here's your network summary for today
+ڕێگەی ڕووت نەدراوە	لم يُمنح إذن الروت	Root permission not granted
+لە KernelSU ڕێگە بە Wifi+ بدە، پاشان ئەپەکە دابخە و بیکەرەوە	امنح Wifi+ الإذن في KernelSU ثم أغلق التطبيق وافتحه	Allow Wifi+ in KernelSU, then close and reopen the app
+ئامێر بەستراوە	جهاز متصل	devices connected
+ڕاگیراوە	متوقف مؤقتاً	Paused
+پاسەوان وەستاوە — دەستپێکردن	الحارس متوقف — تشغيل	Guard is stopped — start
+پاکێج	الباقة	Plan
+سایتی بلۆککراو	مواقع محظورة	Blocked sites
+ڕاگرتن	إيقاف	Pause
+ڕاپۆرت	تقرير	Report
+دوایین ٣ خولەک	آخر 3 دقائق	Last 3 minutes
+ئامێرە بەستراوەکان	الأجهزة المتصلة	Connected devices
+هەمووی	الكل	See all
+زۆرترین سایتی ئەمڕۆ	أكثر المواقع اليوم	Top sites today
+دوایین جار	آخر مرة	Last seen
+ئینتەرنێت کار دەکات	الإنترنت يعمل	Internet is working
+▶  ئینتەرنێت بگەڕێنەوە	▶  أعد الإنترنت	▶  Resume internet
+⏸  ئینتەرنێت ڕاگرە	⏸  أوقف الإنترنت	⏸  Pause internet
+📱  ئامێرەکان	📱  الأجهزة	📱  Devices
+📶  هۆتسپۆت	📶  نقطة الاتصال	📶  Hotspot
+⚡  خێرایی	⚡  السرعة	⚡  Speed
+⚙  دۆخی ئاسان بکوژێنەوە	⚙  أوقف الوضع السهل	⚙  Turn off easy mode
+پاشەکەوت کرا ✓	تم الحفظ ✓	Saved ✓
+هەڵە ڕوویدا	حدث خطأ	An error occurred
+گەڕێندرایەوە ✓	تمت الاستعادة ✓	Restored ✓
+فایلەکە هەڵەیە	الملف غير صالح	Invalid file
+ڕەنگی سەرەکی	اللون الرئيسي	Main color
+دۆخ	الوضع	Mode
+ڕووناک	فاتح	Light
+تاریک	داكن	Dark
+فۆنت	الخط	Font
+وەزیرمەتن	وزيرمتن	Vazirmatn
+سیستەم	النظام	System
+وەزیرمەتن فۆنتێکی کوردییە و هەموو پیتەکانی وەک ڕ ڵ ێ ۆ ە بە جوانی پیشان دەدات	وزيرمتن خط يدعم الكردية ويعرض كل الحروف مثل ڕ ڵ ێ ۆ ە بشكل جميل	Vazirmatn supports Kurdish and shows letters like ڕ ڵ ێ ۆ ە beautifully
+زمان	اللغة	Language
+کوردی	الكردية	Kurdish
+هەموو ڕووکاری ئەپەکە بەم زمانانە وەردەگێڕدرێت	تتم ترجمة واجهة التطبيق كاملة لهذه اللغات	The whole app interface is translated into these languages
+دۆخی ئاسان	الوضع السهل	Easy mode
+تەنیا دوگمە گەورەکان، بۆ دایک و باوک	الأزرار الكبيرة فقط، للأهل	Big buttons only, for parents
+پاسەوان	الحارس	Guard
+پاسەوانی Wifi	حارس Wifi	Wifi guard
+چاودێری هۆتسپۆت، بلۆک و سنوورەکان	مراقبة نقطة الاتصال، الحظر والحدود	Hotspot monitoring, blocks and limits
+خێرایی لە شریتی ئاگادارکردنەوە	السرعة في شريط الإشعارات	Speed in notification bar
+پشکنینی ڕووت	فحص الروت	Root check
+ڕووت کار دەکات ✓	الروت يعمل ✓	Root works ✓
+ڕێگە نەدراوە	لم يُمنح الإذن	Not granted
+قوفڵ	القفل	Lock
+قوفڵی ئەپ	قفل التطبيق	App lock
+سەرەتا PIN دابنێ	عيّن PIN أولاً	Set a PIN first
+PIN دانراوە	تم تعيين PIN	PIN is set
+گۆڕینی PIN	تغيير PIN	Change PIN
+پەنجەمۆر	البصمة	Fingerprint
+پاشەکەوتکردنی ڕێکخستنەکان	نسخ الإعدادات احتياطياً	Back up settings
+ئامێر، پرۆفایل و ڕێکخستنەکان وەک JSON	الأجهزة والملفات والإعدادات بصيغة JSON	Devices, profiles and settings as JSON
+ویجێت: لە شاشەی سەرەکی دەست ڕابگرە ← Widgets ← Wifi	الودجت: اضغط مطولاً على الشاشة الرئيسية ← Widgets ← Wifi	Widget: long-press the home screen → Widgets → Wifi
+دوگمەی خێرا: شریتی سەرەوە بکێشە ← ✏ ← «Wifi+ ڕاگرتن» زیاد بکە	الزر السريع: اسحب الشريط العلوي ← ✏ ← أضف «Wifi+ إيقاف»	Quick tile: pull down the top bar → ✏ → add "Wifi+ pause"
+PINی نوێ (٤-٨ ژمارە	PIN جديد (4-8 أرقام	New PIN (4-8 digits
+چۆن دروستی بکەیت	كيف تنشئه	How to set it up
+١. لە تێلێگرام بۆ @BotFather بنووسە و /newbot بنێرە	1. في تيليجرام راسل @BotFather وأرسل /newbot	1. In Telegram message @BotFather and send /newbot
+٢. ئەو Tokenەی پێت دەدات لێرە دابنێ	2. ضع الـ Token الذي يعطيك هنا	2. Paste the token it gives you here
+٣. بۆتەکەت بکەرەوە و ئەمە بنێرە	3. افتح البوت وأرسل هذا	3. Open your bot and send this
+پاشەکەوت و تاقیکردنەوە	حفظ واختبار	Save and test
+بۆتەکە کار دەکات ✓ ئێستا /link	البوت يعمل ✓ الآن أرسل /link	Bot works ✓ now send /link
+بنێرە		
+Tokenەکە هەڵەیە یان ئینتەرنێت نییە	الـ Token خاطئ أو لا يوجد إنترنت	Token is wrong or there's no internet
+بەستراوە ✓	متصل ✓	Linked ✓
+نەبەستراوە	غير متصل	Not linked
+ڕاپۆرتی ڕۆژانە	تقرير يومي	Daily report
+هەموو ڕۆژێک کاتژمێر ٩ی شەو	كل يوم الساعة 9 مساءً	Every day at 9 PM
+نامەی تاقیکردنەوە	رسالة اختبار	Test message
+پچڕاندن	فصل	Unlink
+ڕاپۆرتی Wifi	تقرير Wifi	Wifi report
+PDF دروست کرا ✓	تم إنشاء PDF ✓	PDF created ✓
+وێنە دروست کرا ✓	تم إنشاء الصورة ✓	Image created ✓
+هەفتە	أسبوع	Week
+کۆی هۆتسپۆت	إجمالي نقطة الاتصال	Hotspot total
+مۆبایل	هاتف	Phone
+ڕیزبەندی ئامێرەکان	ترتيب الأجهزة	Device ranking
+هێشتا هیچ زانیارییەک نییە	لا توجد بيانات بعد	No data yet
+ڕاپۆرتی هەفتانە	التقرير الأسبوعي	Weekly report
+وێنە	صورة	Image
+ناردنی ڕاپۆرت	إرسال التقرير	Send report
+گەڕان، بۆ نموونە tiktok	بحث، مثلاً tiktok	Search, e.g. tiktok
+مانگ	شهر	Month
+هەموو ئامێرەکان	كل الأجهزة	All devices
+هەموو جۆرەکان	كل الفئات	All categories
+» لەم ماوەیەدا نەکراوەتەوە	» لم يُفتح في هذه الفترة	" was not opened in this period
+جار کراوەتەوە، دوایین جار	مرة، آخرها	times, last at
+هیچ ئاگادارکردنەوەیەک نییە	لا توجد تنبيهات	No notifications
+وەشانی	الإصدار	Version
+دروستکراوە لەلایەن گەشتیار یوسف و تیمی پرۆفیسۆر	من صنع گەشتیار یوسف وفريق البروفيسور	Made by Gashtiar Yusuf and the Professor team
+کەناڵی تێلێگرام	قناة تيليجرام	Telegram channel
+پشکنینی وەشانی نوێ	التحقق من إصدار جديد	Check for updates
+نەتوانرا پشکنین بکرێت	تعذر التحقق	Couldn't check
+وەشانی نوێ هەیە: 1.0	يوجد إصدار جديد: 1.0	New version available: 1.0
+نوێترین وەشانت هەیە ✓	لديك أحدث إصدار ✓	You have the latest version ✓
+بلۆککردنی ئامێر	حظر جهاز	Block a device
+لیستی سپی	القائمة البيضاء	Whitelist
+قوفڵی کاتی	قفل مؤقت	Temporary lock
+خێزان و پرۆفایل	العائلة والملفات	Family and profiles
+باشترین ڕێکخستن	أفضل الإعدادات	Best settings
+تاقیکردنەوەی خێرایی	اختبار السرعة	Speed test
+پشکنەری DNS	فاحص DNS	DNS checker
+ئیشارەت و تاوەر	الإشارة والبرج	Signal & tower
+نەخشەی ئیشارەت	خريطة الإشارة	Signal map
+داتای پاکێج	بيانات الباقة	Plan data
+پێشبینی داتا	توقع البيانات	Data forecast
+ئەپەکانی مۆبایل	تطبيقات الهاتف	Phone apps
+فایەروۆڵ	الجدار الناري	Firewall
+IPی گشتی	IP العام	Public IP
+پشکنینی پۆرت	فحص المنفذ	Port check
+تۆرێنت	تورنت	Torrent
+پاشەکەوتی داتا	توفير البيانات	Data saver
+QR کۆد	رمز QR	QR code
+خشتەی هۆتسپۆت	جدول نقطة الاتصال	Hotspot schedule
+مێژووی سایتەکان	سجل المواقع	Site history
+تێلێگرام	تيليجرام	Telegram
+ڕەنگ و تێم	الألوان والسمة	Colors & theme
+پاشەکەوتکردن	النسخ الاحتياطي	Backup
+گەرمی مۆبایل	حرارة الهاتف	Phone temperature
+دەربارە	حول	About
+ئامێر، تایبەتمەندی یان سایت…	جهاز أو ميزة أو موقع…	Device, feature or site…
+تایبەتمەندییەکان	الميزات	Features
+ئامێرەکان	الأجهزة	Devices
+سایتەکان	المواقع	Sites
+جار	مرة	times
+تۆڕەکەت	شبكتك	Your network,
+ڕێکخراو	منظمة	organized
+لە یەک شوێندا	في مكان واحد	in one place
+ببینە کێ بە هۆتسپۆتەکەتەوە بەستراوە، بلۆکی بکە و بزانە چەندی بەکارهێناوە	شاهد من يتصل بنقطة الاتصال، احظره واعرف كم استهلك	See who's on your hotspot, block them and know how much they used
+خێزانەکەت	عائلتك	Your family,
+پارێزراو	محمية	protected
+بە ئاسانی	بسهولة	easily
+کاتی نووستن، کاتی خوێندن، سنووری ئەپەکان و مێژووی سایتەکان	وقت النوم، وقت الدراسة، حدود التطبيقات وسجل المواقع	Bedtime, study time, app limits and site history
+بە زانیاری	بمعرفة	with insight
+خێرایی، باشترین DNS، ئیشارەت و پاکێجەکەت بە وردی بپشکنە	افحص السرعة وأفضل DNS والإشارة وباقتك بدقة	Check speed, best DNS, signal and your plan in detail
+داوای ڕێگەی ڕووت دەکرێت…	جارٍ طلب إذن الروت…	Requesting root permission…
+ڕووت نەدۆزرایەوە — هەندێک تایبەتمەندی کار ناکەن	لم يُعثر على روت — بعض الميزات لن تعمل	Root not found — some features won't work
+دواتر	التالي	Next
+دەستپێبکە	ابدأ	Get started
+PIN بنووسە	أدخل PIN	Enter PIN
+سۆشیاڵ میدیا	التواصل الاجتماعي	Social media
+ڤیدیۆ	فيديو	Video
+یاری	ألعاب	Games
+خوێندن	دراسة	Study
+نامەناردن	المراسلة	Messaging
+بازاڕکردن	التسوق	Shopping
+هەواڵ	الأخبار	News
+ڕێکلام	الإعلانات	Ads
+گەورەساڵان	للبالغين	Adult
+هیتر	أخرى	Other
+خێرا و پارێزراو	سريع وآمن	Fast and private
+جێگیر	مستقر	Reliable
+سایتە مەترسیدارەکان بلۆک دەکات	يحظر المواقع الخطرة	Blocks dangerous sites
+ڕێکلام بلۆک دەکات	يحظر الإعلانات	Blocks ads
+ڕێکلام و سایتی گەورەساڵان	الإعلانات ومواقع البالغين	Ads and adult sites
+بۆ خێزان	للعائلة	For families
+خێرا	سريع	Fast
+ڕێکخستن لە ماڵپەڕ	الإعداد من الموقع	Configured on website
+تابلێت	تابلت	Tablet
+کۆمپیوتەر	حاسوب	Computer
+تیڤی	تلفاز	TV
+ئامێری یاری	جهاز ألعاب	Game console
+پرینتەر	طابعة	Printer
+بێدەنگ	صامت	Silent
+بیپ	صفارة	Beep
+دووبار	مزدوج	Double
+ئاگاداری	تنبيه	Alert
+پشتڕاستکردنەوە	تأكيد	Confirm
+پیپ	نقرة	Pip
+کاتژمێر	ساعة	h
+خولەک لەمەوبەر	دقيقة مضت	min ago
+کاتژمێر لەمەوبەر	ساعة مضت	h ago
+ڕۆژ لەمەوبەر	يوم مضى	days ago
+3G/2G (بێ 4G	3G/2G (بدون 4G	3G/2G (no 4G
+خێراترین DNS	أسرع DNS	Fastest DNS
+هەموو DNSەکان دەپشکنێت و خێراترینیان بۆ مۆبایل و هۆتسپۆت دادەنێت	يفحص كل خوادم DNS ويضبط الأسرع للهاتف ونقطة الاتصال	Tests all DNS servers and sets the fastest for phone and hotspot
+خێراترین	الأسرع	Fastest
+Data Saverی سیستەم	Data Saver في النظام	System Data Saver
+کاتێک چالاکە ئەپەکان لە پشتەوە سنووردار دەکرێن و هەندێک جار خاو دەبن	عند تفعيله تُقيّد التطبيقات في الخلفية وتبطؤ أحياناً	When on, background apps are restricted and sometimes slow
+چالاکە	مفعّل	On
+ئەلگۆریتمی TCP	خوارزمية TCP	TCP algorithm
+BBR لە تۆڕی مۆبایلدا خێرایی جێگیرتر و Pingی کەمتر دەدات. ئێرە	BBR يعطي سرعة أثبت وPing أقل على شبكة الجوال. المتاح	BBR gives steadier speed and lower ping on mobile networks. Available
+کردنەوەی خێراتری پەیوەندییەکان	فتح الاتصالات بشكل أسرع	Faster connection opening
+پەنجەرەی سەرەتایی TCP	نافذة TCP الابتدائية	TCP initial window
+داگرتن لە چرکەکانی یەکەمدا خێراتر دەست پێدەکات	يبدأ التنزيل أسرع في الثواني الأولى	Downloads ramp up faster in the first seconds
+بنەڕەت	افتراضي	Default
+دەبێت 4G یان 5G چالاک بێت. ئەگەر نا، لە ڕێکخستنی سیستەمەوە بیگۆڕە	يجب تفعيل 4G أو 5G. إن لم يكن، غيّره من إعدادات النظام	4G or 5G should be on. If not, change it in system settings
+خێرایی زۆری هۆتسپۆت (Offload	سرعة نقطة اتصال قصوى (Offload	Max hotspot speed (Offload
+خێراترە و کەمتر گەرم دەبێت، بەڵام ژماردنی داتا، سنووری خێرایی و بلۆکی هەر ئامێرێک کار ناکەن	أسرع وأقل حرارة، لكن عدّ البيانات وحد السرعة وحظر الأجهزة لا تعمل	Faster and cooler, but data counting, speed limits and per-device blocking won't work
+کوژاوە (بۆ کۆنترۆڵ	متوقف (للتحكم	Off (for control
+بە ئارەزووی خۆت	حسب رغبتك	Your choice
+هیچ DNSێک وەڵامی نەدایەوە	لم يستجب أي DNS	No DNS responded
+دانرا	تم التعيين	set
+Data Saver کوژایەوە	تم إيقاف Data Saver	Data Saver turned off
+پشتیوانی ناکرێت	غير مدعوم	Not supported
+چالاک کرا	تم التفعيل	Enabled
+دانرا (کاریگەری دوای پچڕان و بەستنەوەی داتا دەردەکەوێت	تم (يظهر الأثر بعد إعادة اتصال البيانات	Set (takes effect after reconnecting data
+Offload چالاک کرا — هۆتسپۆت بکوژێنەوە و هەڵیبکەرەوە	تم تفعيل Offload — أطفئ نقطة الاتصال وشغّلها	Offload enabled — turn the hotspot off and on
+Offload کوژایەوە — کۆنترۆڵی ئامێرەکان گەڕایەوە	تم إيقاف Offload — عاد التحكم بالأجهزة	Offload disabled — device control is back
+هەموو ڕێکخستنەکان گەڕێندرانەوە بۆ پێشوو	تمت استعادة كل الإعدادات السابقة	All settings restored
+کراوە (بێ وشەی نهێنی	مفتوحة (بدون كلمة مرور	Open (no password
+Cloudflare (نزیکترین	Cloudflare (الأقرب	Cloudflare (nearest
+ئەوروپا (Hetzner	أوروبا (Hetzner	Europe (Hetzner
+ئەوروپا (Tele2	أوروبا (Tele2	Europe (Tele2
+ناو نەدۆزرایەوە	لم يُعثر على الاسم	Name not found
+بە وایفایەوە نەبەستراویت	لست متصلاً بالواي فاي	You're not connected to Wi-Fi
+WPA2/WPA3	WPA2/WPA3	WPA2/WPA3
+ڕۆژ	يوم	day
+ئامێرەکانی هۆتسپۆت	أجهزة نقطة الاتصال	hotspot devices
+بلۆکی دەستی	حظر يدوي	Manual block
+کاتی میوان تەواو بوو	انتهى وقت الضيف	Guest time ended
+داتای میوان تەواو بوو	انتهت بيانات الضيف	Guest data used up
+سنووری داتا تەواو بوو	انتهى حد البيانات	Data limit reached
+کاتی ڕۆژانە تەواو بوو	انتهى الوقت اليومي	Daily time is up
+ئاگادارکردنەوە	تنبيه	Alert
