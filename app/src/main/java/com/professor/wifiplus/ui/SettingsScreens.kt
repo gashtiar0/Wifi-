@@ -106,13 +106,13 @@ fun SettingsScreen(nav: Nav) {
                     Spacer(Modifier.height(14.dp))
                     Text("فۆنت", style = MaterialTheme.typography.titleSmall)
                     Spacer(Modifier.height(6.dp))
-                    Chips(listOf("وەزیرمەتن", "سیستەم", "Serif", "Mono"), Prefs.fontIdx) { Prefs.fontIdx = it }
-                    Text("وەزیرمەتن فۆنتێکی کوردییە و هەموو پیتەکانی وەک ڕ ڵ ێ ۆ ە بە جوانی پیشان دەدات.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
+                    Chips(listOf("خۆکار", "وەزیرمەتن", "Serif", "Mono"), Prefs.fontIdx) { Prefs.fontIdx = it }
+                    Text("«خۆکار» فۆنتی مۆبایلەکەت بەکاردەهێنێت. وەزیرمەتن فۆنتێکی کوردییە بۆ ئەوەی پیتەکانی وەک ڕ ڵ ێ ۆ ە ڕوونتر بن.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
                     Spacer(Modifier.height(14.dp))
                     Text("زمان", style = MaterialTheme.typography.titleSmall)
                     Spacer(Modifier.height(6.dp))
-                    Chips(listOf("کوردی", "عربي", "English"), listOf("ckb", "ar", "en").indexOf(Prefs.lang).coerceAtLeast(0)) { Prefs.lang = listOf("ckb", "ar", "en")[it] }
-                    Text("هەموو ڕووکاری ئەپەکە بەم زمانانە وەردەگێڕدرێت.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
+                    Chips(listOf("خۆکار", "کوردی", "عربي", "English"), listOf("auto", "ckb", "ar", "en").indexOf(Prefs.lang).coerceAtLeast(0)) { Prefs.lang = listOf("auto", "ckb", "ar", "en")[it] }
+                    Text("«خۆکار»: ئەگەر مۆبایلەکەت عەرەبی بێت ئەپەکە عەرەبی دەبێت، ئەگەر نا کوردی دەبێت. هەموو ڕووکاری ئەپەکە وەردەگێڕدرێت.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
                     Spacer(Modifier.height(8.dp))
                     ToggleRow(Ic.Person, "دۆخی ئاسان", "تەنیا دوگمە گەورەکان، بۆ دایک و باوک", Prefs.easyMode, Green) { Prefs.easyMode = it }
                 }
@@ -127,6 +127,7 @@ fun SettingsScreen(nav: Nav) {
                         if (it) Repo.startService(ctx) else { Repo.stopService(ctx); scope.launch(Dispatchers.IO) { NetEngine.teardown() } }
                     }
                     ToggleRow(Ic.Speed, "خێرایی لە شریتی ئاگادارکردنەوە", checked = Prefs.liveSpeedNotif, tint = Blue) { Prefs.liveSpeedNotif = it }
+                    NavRow(Ic.NetCheck, "پشکنینی کێشە", "ڕووت، هۆتسپۆت و پاسەوان", tint = Red) { nav.go("diag") }
                     NavRow(Ic.Tune, "پشکنینی ڕووت", Repo.rootOk.value?.let { if (it) "ڕووت کار دەکات ✓" else "ڕێگە نەدراوە" } ?: "—", tint = Orange) {
                         scope.launch { Repo.rootOk.value = withContext(Dispatchers.IO) { Root.check() } }
                     }

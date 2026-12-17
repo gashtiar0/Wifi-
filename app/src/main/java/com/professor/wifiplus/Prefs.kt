@@ -40,9 +40,17 @@ object Prefs {
     var biometric by B("biometric", false)
     var themeColor by I("themeColor", 0)
     var darkMode by I("darkMode", 0) // 0 system, 1 light, 2 dark
-    var fontIdx by I("fontIdx", 0)
+    var fontIdx by I("fontMode", 0) // 0 phone system font, 1 Vazirmatn, 2 serif, 3 mono
     var easyMode by B("easyMode", false)
-    var lang by S("lang", "ckb")
+    var lang by S("langMode", "auto") // auto, ckb, ar, en
+
+    /** Language actually used. "auto" follows the phone: Arabic phone -> Arabic, otherwise Kurdish. */
+    val effLang: String
+        get() {
+            val l = lang
+            if (l != "auto") return l
+            return if (java.util.Locale.getDefault().language == "ar") "ar" else "ckb"
+        }
 
     // Guard
     var guardEnabled by B("guardEnabled", true)

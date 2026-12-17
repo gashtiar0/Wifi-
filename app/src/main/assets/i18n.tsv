@@ -608,3 +608,27 @@ WPA2/WPA3	WPA2/WPA3	WPA2/WPA3
 سنووری داتا تەواو بوو	انتهى حد البيانات	Data limit reached
 کاتی ڕۆژانە تەواو بوو	انتهى الوقت اليومي	Daily time is up
 ئاگادارکردنەوە	تنبيه	Alert
+پشکنینی کێشە	تشخيص المشاكل	Troubleshoot
+ڕووت، هۆتسپۆت و پاسەوان	الروت ونقطة الاتصال والحارس	Root, hotspot and guard
+ئەگەر شتێک کار ناکات	إذا لم يعمل شيء	If something doesn't work
+ڕێگەی ڕووت	إذن الروت	Root permission
+دراوە	ممنوح	Granted
+نەدراوە	غير ممنوح	Not granted
+su لە مۆبایلەکەدا هەیە	su موجود في الهاتف	su exists on the phone
+هۆتسپۆت هەڵکراوە	نقطة الاتصال مفعلة	Hotspot is on
+ڕووکاری هۆتسپۆت دۆزرایەوە	تم العثور على واجهة نقطة الاتصال	Hotspot interface found
+پاسەوان کار دەکات	الحارس يعمل	Guard is running
+بۆ ئەوەی ئەپەکە ئامێرەکان ببینێت، دەبێت ڕێگەی ڕووتی پێبدەیت:	لكي يرى التطبيق الأجهزة يجب منحه إذن الروت:	To see devices, the app needs root permission:
+کردنەوەی KernelSU	فتح KernelSU	Open KernelSU
+دووبارە پشکنین	إعادة الفحص	Check again
+کۆپیکردن	نسخ	Copy
+ئامێرەکان نابینرێن	لا تظهر الأجهزة	Devices not visible
+لە KernelSU ڕێگە بە Wifi+ بدە. دەست لێدە بۆ ڕێنمایی	امنح Wifi+ الإذن في KernelSU. اضغط للإرشادات	Allow Wifi+ in KernelSU. Tap for help
+دەست لێدە بۆ پشکنینی کێشەکە	اضغط لتشخيص المشكلة	Tap to troubleshoot
+ڕووت نییە بۆیە ئامێرەکان نابینرێن	لا يوجد روت لذلك لا تظهر الأجهزة	No root, so devices aren't visible
+«خۆکار» فۆنتی مۆبایلەکەت بەکاردەهێنێت. وەزیرمەتن فۆنتێکی کوردییە بۆ ئەوەی پیتەکانی وەک ڕ ڵ ێ ۆ ە ڕوونتر بن	«تلقائي» يستخدم خط هاتفك. وزيرمتن خط كردي لتكون حروف مثل ڕ ڵ ێ ۆ ە أوضح	"Automatic" uses your phone's font. Vazirmatn is a Kurdish font that makes letters like ڕ ڵ ێ ۆ ە clearer
+«خۆکار»: ئەگەر مۆبایلەکەت عەرەبی بێت ئەپەکە عەرەبی دەبێت، ئەگەر نا کوردی دەبێت. هەموو ڕووکاری ئەپەکە وەردەگێڕدرێت	«تلقائي»: إذا كان هاتفك بالعربية يصبح التطبيق عربياً، وإلا يكون كردياً. تُترجم الواجهة كاملة	"Automatic": Arabic phone → Arabic app, otherwise Kurdish. The whole interface is translated
+١. KernelSU بکەرەوە	1. افتح KernelSU	1. Open KernelSU
+٢. بڕۆ بۆ بەشی Superuser	2. اذهب إلى قسم Superuser	2. Go to Superuser
+٣. Wifi+ بدۆزەرەوە و سویچەکەی هەڵبکە	3. ابحث عن Wifi+ وفعّل المفتاح	3. Find Wifi+ and turn its switch on
+٤. بگەڕێوە ئێرە و «دووبارە پشکنین» دابگرە	4. ارجع هنا واضغط «إعادة الفحص»	4. Come back and tap "Check again"

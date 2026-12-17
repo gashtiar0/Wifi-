@@ -17,12 +17,17 @@ android {
         versionName = "1.0.$runNumber"
     }
     signingConfigs {
-        getByName("debug")
+        create("wifiplus") {
+            storeFile = file("wifiplus.jks")
+            storePassword = "professor2026"
+            keyAlias = "wifiplus"
+            keyPassword = "professor2026"
+        }
     }
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("wifiplus")
         }
     }
     buildFeatures {

@@ -46,7 +46,7 @@ object I18n {
     private val kurdish = Regex("[\\u0600-\\u06FF]")
 
     fun t(s: String): String {
-        val lang = Prefs.lang
+        val lang = Prefs.effLang
         if (lang != "ar" && lang != "en") return s
         if (!kurdish.containsMatchIn(s)) return s
         load()

@@ -44,6 +44,7 @@ import com.professor.wifiplus.Lists
 fun HomeScreen(nav: Nav, onVoice: () -> Unit) {
     val devices by Repo.devices.collectAsState()
     val iface by Repo.iface.collectAsState()
+    val apOn by Repo.hotspotOn.collectAsState()
     val root by Repo.rootOk.collectAsState()
     val down by Repo.liveDown.collectAsState()
     val up by Repo.liveUp.collectAsState()
@@ -77,14 +78,14 @@ fun HomeScreen(nav: Nav, onVoice: () -> Unit) {
             }
         }
 
-        if (root == false) item {
-            WCard {
+        if (root == false || (apOn && iface == null)) item {
+            WCard(onClick = { nav.go("diag") }) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     IconBadge(Ic.Warn, Red)
                     Spacer(Modifier.width(12.dp))
                     Column {
-                        Text("ڕێگەی ڕووت نەدراوە", style = MaterialTheme.typography.titleSmall)
-                        Text("لە KernelSU ڕێگە بە Wifi+ بدە، پاشان ئەپەکە دابخە و بیکەرەوە.", style = MaterialTheme.typography.bodySmall)
+                        Text(if (root == false) "ڕێگەی ڕووت نەدراوە" else "ئامێرەکان نابینرێن", style = MaterialTheme.typography.titleSmall)
+                        Text(if (root == false) "لە KernelSU ڕێگە بە Wifi+ بدە. دەست لێدە بۆ ڕێنمایی." else "دەست لێدە بۆ پشکنینی کێشەکە.", style = MaterialTheme.typography.bodySmall)
                     }
                 }
             }
@@ -100,7 +101,7 @@ fun HomeScreen(nav: Nav, onVoice: () -> Unit) {
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
-                        Text(if (iface != null) "هۆتسپۆت چالاکە" else "هۆتسپۆت کوژاوەتەوە", color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                        Text(if (apOn) "هۆتسپۆت چالاکە" else "هۆتسپۆت کوژاوەتەوە", color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.height(4.dp))
                         Text("${online.size} ئامێر بەستراوە" + if (Prefs.pauseAll) " • ڕاگیراوە" else "", color = Color.White.copy(alpha = 0.9f), fontSize = 14.sp)
                         Spacer(Modifier.height(12.dp))
@@ -162,7 +163,7 @@ fun HomeScreen(nav: Nav, onVoice: () -> Unit) {
 
         // devices
         item { SectionTitle("ئامێرە بەستراوەکان", "هەمووی") { nav.tab("devices") } }
-        if (online.isEmpty()) item { Empty(if (iface == null) "هۆتسپۆت کوژاوەتەوە" else "هیچ ئامێرێک بەستراو نییە") }
+        if (online.isEmpty()) item { Empty(if (!apOn) "هۆتسپۆت کوژاوەتەوە" else "هیچ ئامێرێک بەستراو نییە") }
         items(online.size.coerceAtMost(5)) { i -> DeviceRow(online[i]) { nav.go("device/${online[i].d.mac}") } }
 
         // top sites today
@@ -239,13 +240,14 @@ fun DeviceRow(s: DevState, onClick: () -> Unit) {
 fun EasyHome(nav: Nav) {
     val devices by Repo.devices.collectAsState()
     val iface by Repo.iface.collectAsState()
+    val apOn by Repo.hotspotOn.collectAsState()
     Repo.tick.collectAsState().value
     ScreenList("Wifi+") {
         item {
             WCard {
                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {
-                    Icon(if (iface != null) Ic.Hotspot else Ic.WifiOff, null, tint = if (iface != null) Green else Red, modifier = Modifier.size(56.dp))
-                    Text(if (iface != null) "ئینتەرنێت کار دەکات" else "هۆتسپۆت کوژاوەتەوە", style = MaterialTheme.typography.titleLarge)
+                    Icon(if (apOn) Ic.Hotspot else Ic.WifiOff, null, tint = if (apOn) Green else Red, modifier = Modifier.size(56.dp))
+                    Text(if (apOn) "ئینتەرنێت کار دەکات" else "هۆتسپۆت کوژاوەتەوە", style = MaterialTheme.typography.titleLarge)
                     Text("${devices.count { it.online }} ئامێر بەستراوە", color = pal.sub)
                 }
             }

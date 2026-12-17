@@ -42,6 +42,7 @@ class GuardService : Service() {
     private var idleSince = 0L
     private var lastScheduleMin = -1
     private var lastTg = 0L
+    private var lastRootRetry = 0L
     @Volatile private var tgBusy = false
     private var lastPwCheck = 0L
     private val alertThrottle = HashMap<String, Long>()
@@ -114,11 +115,14 @@ class GuardService : Service() {
         lastTotalRx = trx; lastTotalTx = ttx
 
         // ----- hotspot interface -----
-        val iface = if (root) NetEngine.detectIface() else null
+        if (!root && now - lastRootRetry > 30_000) { lastRootRetry = now; Repo.rootOk.value = Root.check() }
+        val iface = if (Repo.rootOk.value == true) NetEngine.detectIface() else null
+        val apOn = iface != null || HotspotState.isOn(this)
+        Repo.hotspotOn.value = apOn
         if (iface != prevIface) {
             if (prevIface != "?") {
-                Repo.db.hotspotState(iface != null)
-                Repo.db.event("hotspot", if (iface != null) "هۆتسپۆت هەڵکرا ($iface)" else "هۆتسپۆت کوژایەوە")
+                Repo.db.hotspotState(apOn)
+                Repo.db.event("hotspot", if (apOn) "هۆتسپۆت هەڵکرا (${iface ?: "?"})" else "هۆتسپۆت کوژایەوە")
             }
             prevIface = iface
             if (iface == null) DnsProxy.stop()

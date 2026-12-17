@@ -67,7 +67,7 @@ class MainActivity : ComponentActivity() {
             val v by Prefs.version.collectAsState()
             key(Prefs.themeColor, Prefs.darkMode, Prefs.fontIdx, Prefs.lang) {
                 WifiTheme {
-                    val dir = if (Prefs.lang == "en") LayoutDirection.Ltr else LayoutDirection.Rtl
+                    val dir = if (Prefs.effLang == "en") LayoutDirection.Ltr else LayoutDirection.Rtl
                     CompositionLocalProvider(LocalLayoutDirection provides dir) {
                         if (v >= 0) Root(this)
                     }
@@ -153,6 +153,7 @@ fun MainShell() {
             r == "speed" -> SpeedScreen(nav)
             r == "dns" -> DnsScreen(nav)
             r == "optimize" -> OptimizeScreen(nav)
+            r == "diag" -> DiagScreen(nav)
             r == "signal" -> SignalScreen(nav)
             r == "usage" -> UsageScreen(nav)
             r == "apps" -> AppsScreen(nav)

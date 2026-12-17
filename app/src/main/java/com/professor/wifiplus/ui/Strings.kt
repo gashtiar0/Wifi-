@@ -33,6 +33,6 @@ object S {
 
     fun tr(key: String): String {
         val v = t[key] ?: return key
-        return when (Prefs.lang) { "ar" -> v.second; "en" -> v.third; else -> v.first }
+        return when (Prefs.effLang) { "ar" -> v.second; "en" -> v.third; else -> v.first }
     }
 }

@@ -29,6 +29,7 @@ object Repo {
 
     val devices = MutableStateFlow<List<DevState>>(emptyList())
     val iface = MutableStateFlow<String?>(null)
+    val hotspotOn = MutableStateFlow(false)
     val rootOk = MutableStateFlow<Boolean?>(null)
     val serviceRunning = MutableStateFlow(false)
     val liveDown = MutableStateFlow(0L)

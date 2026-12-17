@@ -50,7 +50,7 @@ val Vazirmatn = FontFamily(
 )
 
 val LocalPal = staticCompositionLocalOf {
-    Palette(Color(0xFF5B5BF7), Color(0xFFEDEDFE), Color(0xFFF4F5FB), Color.White, Color(0xFF1B1B2F), Color(0xFF8A8AA3), Color(0xFFEDEEF5), false)
+    Palette(Color(0xFF5B5BF7), Color(0xFFEDEDFE), Color(0xFFF4F5FB), Color.White, Color(0xFF1B1B2F), Color(0xFF5E5E78), Color(0xFFE6E7F0), false)
 }
 
 val pal: Palette @Composable get() = LocalPal.current
@@ -61,20 +61,20 @@ fun soft(c: Color, dark: Boolean) = if (dark) c.copy(alpha = 0.22f) else c.copy(
 fun WifiTheme(content: @Composable () -> Unit) {
     val dark = when (Prefs.darkMode) { 1 -> false; 2 -> true; else -> isSystemInDarkTheme() }
     val primary = themeColors.getOrElse(Prefs.themeColor) { themeColors[0] }
-    val p = if (dark) Palette(primary, soft(primary, true), Color(0xFF0F1020), Color(0xFF1A1B2E), Color(0xFFF2F2FA), Color(0xFF9A9AB5), Color(0xFF26283F), true)
-    else Palette(primary, soft(primary, false), Color(0xFFF4F5FB), Color.White, Color(0xFF1B1B2F), Color(0xFF8A8AA3), Color(0xFFEDEEF5), false)
+    val p = if (dark) Palette(primary, soft(primary, true), Color(0xFF0F1020), Color(0xFF1A1B2E), Color(0xFFF5F5FC), Color(0xFFB4B4CC), Color(0xFF2C2E48), true)
+    else Palette(primary, soft(primary, false), Color(0xFFF4F5FB), Color.White, Color(0xFF15152A), Color(0xFF5E5E78), Color(0xFFE6E7F0), false)
 
-    val family = when (Prefs.fontIdx) { 1 -> FontFamily.Default; 2 -> FontFamily.Serif; 3 -> FontFamily.Monospace; else -> Vazirmatn }
+    val family = when (Prefs.fontIdx) { 1 -> Vazirmatn; 2 -> FontFamily.Serif; 3 -> FontFamily.Monospace; else -> FontFamily.Default }
     val base = TextStyle(fontFamily = family, color = p.text)
     val typo = Typography(
         headlineLarge = base.copy(fontSize = 30.sp, fontWeight = FontWeight.Bold, lineHeight = 38.sp),
         headlineMedium = base.copy(fontSize = 24.sp, fontWeight = FontWeight.Bold),
         titleLarge = base.copy(fontSize = 20.sp, fontWeight = FontWeight.Bold),
         titleMedium = base.copy(fontSize = 16.sp, fontWeight = FontWeight.SemiBold),
-        titleSmall = base.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold),
+        titleSmall = base.copy(fontSize = 15.sp, fontWeight = FontWeight.SemiBold),
         bodyLarge = base.copy(fontSize = 15.sp),
-        bodyMedium = base.copy(fontSize = 14.sp),
-        bodySmall = base.copy(fontSize = 12.sp, color = p.sub),
+        bodyMedium = base.copy(fontSize = 15.sp),
+        bodySmall = base.copy(fontSize = 13.sp, color = p.sub, lineHeight = 19.sp),
         labelLarge = base.copy(fontSize = 14.sp, fontWeight = FontWeight.SemiBold),
         labelMedium = base.copy(fontSize = 12.sp, fontWeight = FontWeight.Medium),
         labelSmall = base.copy(fontSize = 11.sp, color = p.sub),

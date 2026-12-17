@@ -18,7 +18,21 @@ object NetEngine {
     @Volatile private var appSignature = ""
 
     // ---------------- discovery ----------------
+    /** Interfaces Android's tethering service reports as tethered (most reliable on Android 11+). */
+    fun tetheredIfaces(): List<String> {
+        val t = Root.run("dumpsys tethering 2>/dev/null | head -150")
+        val names = LinkedHashSet<String>()
+        Regex("([A-Za-z_][A-Za-z0-9_\\-]*\\d)\\s*-\\s*TETHERED").findAll(t).forEach { names += it.groupValues[1] }
+        for (l in t.lines()) if (l.contains("TetheredState") || l.contains("state=TETHERED", true)) {
+            Regex("\\b(swlan\\d+|wlan\\d+|ap\\d+|softap\\d+|ap_br_\\w+)\\b").find(l)?.let { names += it.groupValues[1] }
+        }
+        return names.toList()
+    }
+
     fun detectIface(): String? {
+        val teth = tetheredIfaces()
+        teth.firstOrNull { n -> listOf("swlan", "wlan", "ap", "softap").any { n.startsWith(it) } }?.let { return it }
+        teth.firstOrNull()?.let { return it }
         val out = Root.lines("ip -o -4 addr show")
         for (l in out) {
             val parts = l.trim().split(Regex("\\s+"))
@@ -36,6 +50,13 @@ object NetEngine {
             if (name.startsWith("wlan") && (inet.startsWith("192.168.43.") || inet.startsWith("10.") && inet.endsWith(".1/24"))) {
                 if (inet.substringBefore('/').endsWith(".1")) return name
             }
+        }
+        // any wifi-like interface other than the client wlan0 that has an address
+        for (l in out) {
+            val parts = l.trim().split(Regex("\\s+"))
+            if (parts.size < 4) continue
+            val name = parts[1].substringBefore('@')
+            if (name != "wlan0" && (name.startsWith("swlan") || name.startsWith("ap_br") || name.startsWith("wlan")) && parts.contains("inet")) return name
         }
         return null
     }

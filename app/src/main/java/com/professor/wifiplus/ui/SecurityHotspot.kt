@@ -135,6 +135,7 @@ fun wifiQrText(ssid: String, pass: String): String {
 fun HotspotScreen(nav: Nav) {
     val ctx = LocalContext.current
     val iface by Repo.iface.collectAsState()
+    val apOn by Repo.hotspotOn.collectAsState()
     val root by Repo.rootOk.collectAsState()
     val v by Prefs.version.collectAsState()
     var ssid by remember { mutableStateOf(Prefs.hsSsid) }
@@ -154,11 +155,11 @@ fun HotspotScreen(nav: Nav) {
         item {
             WCard {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    IconBadge(if (iface != null) Ic.Hotspot else Ic.WifiOff, if (iface != null) Green else Red, 54.dp)
+                    IconBadge(if (apOn) Ic.Hotspot else Ic.WifiOff, if (apOn) Green else Red, 54.dp)
                     Spacer(Modifier.width(12.dp))
                     Column(Modifier.weight(1f)) {
-                        Text(if (iface != null) "هۆتسپۆت چالاکە" else "هۆتسپۆت کوژاوەتەوە", style = MaterialTheme.typography.titleLarge)
-                        Text(if (iface != null) "ڕووکار: $iface" else "هەڵیبکە بۆ بینینی ئامێرەکان", style = MaterialTheme.typography.bodySmall)
+                        Text(if (apOn) "هۆتسپۆت چالاکە" else "هۆتسپۆت کوژاوەتەوە", style = MaterialTheme.typography.titleLarge)
+                        Text(if (iface != null) "ڕووکار: $iface" else if (apOn) "ڕووت نییە بۆیە ئامێرەکان نابینرێن" else "هەڵیبکە بۆ بینینی ئامێرەکان", style = MaterialTheme.typography.bodySmall)
                         if (secNow >= -1) Row(Modifier.padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             Tag("پاراستن: ${NetEngine.securityName(secNow)}", when (secNow) { 0 -> Red; 1 -> Orange; 2, 3 -> Green; else -> pal.sub })
                             if (secNow == 1) Tag("WPA3 پێشنیار دەکرێت", Teal)

@@ -34,6 +34,7 @@ import com.professor.wifiplus.Repo
 fun MoreScreen(nav: Nav) {
     val devices by Repo.devices.collectAsState()
     val iface by Repo.iface.collectAsState()
+    val apOn by Repo.hotspotOn.collectAsState()
     val root by Repo.rootOk.collectAsState()
     val speeds = Repo.db.speeds(1)
 
@@ -47,7 +48,7 @@ fun MoreScreen(nav: Nav) {
                     Spacer(Modifier.height(10.dp))
                     Text(Prefs.hsSsid.ifBlank { "Wifi+" }, color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
                     Text(
-                        (if (iface != null) "هۆتسپۆت چالاکە • $iface" else "هۆتسپۆت کوژاوەتەوە") + " • " + (if (root == true) "ڕووت ✓" else "بێ ڕووت"),
+                        (if (apOn) "هۆتسپۆت چالاکە • $iface" else "هۆتسپۆت کوژاوەتەوە") + " • " + (if (root == true) "ڕووت ✓" else "بێ ڕووت"),
                         color = Color.White.copy(alpha = 0.7f), fontSize = 12.sp
                     )
                     Spacer(Modifier.height(16.dp))
@@ -90,6 +91,7 @@ fun MoreScreen(nav: Nav) {
                 Column {
                     NavRow(Ic.Shield, S.tr("security"), "فایەروۆڵ، VPN، ڕێکلام، تۆماری ئاسایش", tint = Red) { nav.go("security") }
                     NavRow(Ic.Send, S.tr("telegram"), "کۆنترۆڵ لە دوورەوە و ڕاپۆرتی ڕۆژانە", tint = Blue) { nav.go("telegram") }
+                    NavRow(Ic.NetCheck, "پشکنینی کێشە", "ئەگەر شتێک کار ناکات", tint = Orange) { nav.go("diag") }
                     NavRow(Ic.Settings, S.tr("settings"), "ڕووکار، زمان، قوفڵ، پاشەکەوت", tint = pal.sub) { nav.go("settings") }
                     NavRow(Ic.Info, S.tr("about"), "گەشتیار یوسف و تیمی پرۆفیسۆر", tint = pal.primary) { nav.go("about") }
                 }
